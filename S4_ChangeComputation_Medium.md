@@ -1,6 +1,6 @@
 [Home](Home)
 
-![ChangeTestUML](uploads/3f3ebc60cc010bb33065be6e4f342709/ChangeTestUML.png)
+![](https://github.com/johnelwart/Projects/blob/main/Java%20Projects/S4_ChangeComputation_Med/ChangeTestUML.png)
 
 ### Problem Statement
 The purpose of this program is to allow the user to input the amount they paid in USD and the program tells the cashier how much change to give in Euros. The program must also display how many of each bill/coin to give.
