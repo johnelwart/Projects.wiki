@@ -1,4 +1,4 @@
-# John Elwarts' computer science project portfolio
+# John Elwarts' Computer Science Project Portfolio
 
 ## Computers in Engineering (Spring 2021)
 - [HW1 - Blackjack Dice Game](https://github.com/johnelwart/Projects/tree/main/C%2B%2B%20Projects/Homework%201/src)
