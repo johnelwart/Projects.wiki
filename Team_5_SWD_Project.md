@@ -46,4 +46,4 @@ The user can now log out by clicking on the logout button on the organization ho
 
 ### Source Code
 
-[Click here to view source code](https://github.com/johnelwart/Projects/tree/main/Java%20Projects/team5_swd/src)
+[Source Code](https://github.com/johnelwart/Projects/tree/main/Java%20Projects/team5_swd/src)
