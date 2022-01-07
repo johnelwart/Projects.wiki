@@ -11,4 +11,3 @@
 - [ ] [28_18_Blackjack_Hard](28_18_Blackjack_Hard)
 - [ ] [21_14_PostFixEval_Hard](21_14_PostFixEval_Hard)
 - [ ] [S36_Thanksgiving_Hard](S36_Thanksgiving_Hard)
-- [ ] [Team_5_software_design_project](Team_5_software_design_project)
