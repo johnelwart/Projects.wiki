@@ -1,5 +1,3 @@
-# Team 5 Group Project
-
 [Home](Home)
 
 
