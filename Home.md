@@ -19,3 +19,4 @@
 - [ ] [Networking Blackjack Game](28_18_Blackjack_Hard)
 - [ ] [Postfix Calculator](21_14_PostFixEval_Hard)
 - [ ] [Thanksgiving Optimization](S36_Thanksgiving_Hard)
+- [ ] [Team 5 SWD Project](Team_5_SWD_Project)
