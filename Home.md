@@ -1,14 +1,14 @@
 # John Elwarts' computer science project portfolio
 
 ## Computers in Engineering (Spring 2021)
-- [ ] HW1 - Blackjack Dice Game
-- [ ] HW2 - Mathematical Matrix Implementation
-- [ ] HW3 - Student Seat Assigner
-- [ ] HW4 - Xonix Game
-- [ ] HW5 - Second Game GUI
-- [ ] HW6 - Polymorphism Assignment
-- [ ] HW7 - Asteroids Game
-- [ ] HW8 - Linked List Assignment
+- HW1 - Blackjack Dice Game
+- HW2 - Mathematical Matrix Implementation
+- HW3 - Student Seat Assigner
+- HW4 - Xonix Game
+- HW5 - Second Game GUI
+- HW6 - Polymorphism Assignment
+- HW7 - Asteroids Game
+- HW8 - Linked List Assignment
 
 ## Software design (Fall 2021)
 - [ ] [Change Computation](S4_ChangeComputation_Medium)
