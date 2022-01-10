@@ -1,5 +1,3 @@
-# John Elwarts' Computer Science Project Portfolio
-
 ## Computers in Engineering (Spring 2021)
 - [HW1 - Blackjack Dice Game](https://github.com/johnelwart/Projects/tree/main/CIE%20Projects/Homework%201/src)
 - [HW2 - Mathematical Matrix Implementation](https://github.com/johnelwart/Projects/tree/main/CIE20Projects/Homework_2/src)
