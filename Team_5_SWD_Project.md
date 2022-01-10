@@ -1,6 +1,6 @@
 [Home](Home)
 
-![](https://github.com/johnelwart/Projects/blob/main/Java%20Projects/team5_swd/team5_swd.png)
+![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/team5_swd/team5_swd.png)
 
 ### Problem Statement
 
@@ -46,4 +46,4 @@ The user can now log out by clicking on the logout button on the organization ho
 
 ### Source Code
 
-[Source Code](https://github.com/johnelwart/Projects/tree/main/Java%20Projects/team5_swd/src)
+[Source Code](https://github.com/johnelwart/Projects/tree/main/SWD%20Projects/team5_swd/src)
