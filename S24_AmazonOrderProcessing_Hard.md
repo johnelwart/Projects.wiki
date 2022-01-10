@@ -1,6 +1,6 @@
 [Home](Home)
 
-![](https://github.com/johnelwart/Projects/blob/main/Java%20Projects/S24_AmazonOrderProcessing_Hard/AmazonOrderProcessingUML.png)
+![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/S24_AmazonOrderProcessing_Hard/AmazonOrderProcessingUML.png)
 
 ### Problem Statement
 The goal of this project is to emulate an order processing program that processes a list of orders read in from an external file and sort them as they go through each step of the order process.
@@ -12,4 +12,4 @@ This program is multi threaded so when the program begins in main all the nodes 
 Once this program is run, it runs autonomously and does not require any user input to run to completion. Once the orders are delivered the info is printed to the screen along with the truck they were delivered on.
 
 ### Source code
-[Source Code](https://github.com/johnelwart/Projects/tree/main/Java%20Projects/S24_AmazonOrderProcessing_Hard/src)
+[Source Code](https://github.com/johnelwart/Projects/tree/main/SWD%20Projects/S24_AmazonOrderProcessing_Hard/src)
