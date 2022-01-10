@@ -1,6 +1,6 @@
 [Home](Home)
 
-![](https://github.com/johnelwart/Projects/blob/main/Java%20Projects/21-14_PostFixEval_Hard/PostFixUML.png)
+![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/21-14_PostFixEval_Hard/PostFixUML.png)
 
 ### Problem Statement
 The goal of this project is to create a simple calculator using stacks. The program reads the values into a stringBuffer to process using the operation provided.
@@ -12,4 +12,4 @@ The PostFixEvaluator class provides the creation of the stack to hold the intege
 When the user runs this program, the instructions on how to use this program are printed out at the top on how to use the program and what they can do with it. The inputs should be entered as x-value [space] y-value [space] operation and once the enter key is hit the program calculates the total and prints the result to the screen. The user can enter "clear" to clear the stack, "inspect" to see the current values on the stack, and "end" to end the program.
 
 ### Source code
-[Source Code](https://github.com/johnelwart/Projects/tree/main/Java%20Projects/21-14_PostFixEval_Hard/src)
+[Source Code](https://github.com/johnelwart/Projects/tree/main/SWD%20Projects/21-14_PostFixEval_Hard/src)
