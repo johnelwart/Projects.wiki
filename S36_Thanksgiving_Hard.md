@@ -1,6 +1,6 @@
 [Home](Home)
 
-![](https://github.com/johnelwart/Projects/blob/main/Java%20Projects/S36_Thanksgiving_Hard/ThanksgivingUML.png)
+![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/S36_Thanksgiving_Hard/ThanksgivingUML.png)
 
 ### Problem Statement
 The goal of this project is to create an algorithm to optimize the enjoyment of each food based of the stomach capacity provided.
@@ -12,6 +12,6 @@ This project has a total of 5 classes to it. Starting with Food.java, this class
 This program asks the user to enter a volume and enjoyment value for each food item and then the total stomach capacity. Once all the required info is entered, the program does the rest of the work behind the scenes and outputs the optimized enjoyment level.
 
 ### Source code
-[Source code](https://github.com/johnelwart/Projects/tree/main/Java%20Projects/S36_Thanksgiving_Hard/src)
+[Source code](https://github.com/johnelwart/Projects/tree/main/SWD%20Projects/S36_Thanksgiving_Hard/src)
 
-[Test code](https://github.com/johnelwart/Projects/tree/main/Java%20Projects/S36_Thanksgiving_Hard/Test)
+[Test code](https://github.com/johnelwart/Projects/tree/main/SWD%20Projects/S36_Thanksgiving_Hard/Test)
