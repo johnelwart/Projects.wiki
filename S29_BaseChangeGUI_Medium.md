@@ -1,6 +1,6 @@
 [Home](Home)
 
-![](https://github.com/johnelwart/Projects/blob/main/Java%20Projects/S29_BaseChangeGUI_Medium/BaseChangeUML.png)
+![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/S29_BaseChangeGUI_Medium/BaseChangeUML.png)
 
 ### Problem Statement
 The goal of this project is to make a GUI application that converts any two bases that are between base 2 and base 32. The program converts a value given by the user into the desired base also defined by the user. The output that the program calculates is displayed in the output window at the bottom of the GUI.
@@ -12,4 +12,4 @@ The BaseChangeTest class contains a method that loads the .fxml file generated b
 When the user runs this program, a small window pops. The window contains a text field for the user to enter any value they choose and also two sliders, one representing the current base of their value and the other representing the base they wish to convert to. Both the sliders have a minimum value of 2 and a maximum value of 32, representing the range of bases the user can choose from to convert to and from. When the user has entered everything how they want they can press the Calculate button and the program will perform the proper calculation and display the result in the bottom of the window.
 
 ### Source code
-[Source code](https://github.com/johnelwart/Projects/tree/main/Java%20Projects/S29_BaseChangeGUI_Medium/src)
+[Source code](https://github.com/johnelwart/Projects/tree/main/SWD%20Projects/S29_BaseChangeGUI_Medium/src)
