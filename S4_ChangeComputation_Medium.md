@@ -1,6 +1,6 @@
 [Home](Home)
 
-![](https://github.com/johnelwart/Projects/blob/main/Java%20Projects/S4_ChangeComputation_Med/ChangeTestUML.png)
+![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/S4_ChangeComputation_Med/ChangeTestUML.png)
 
 ### Problem Statement
 The purpose of this program is to allow the user to input the amount they paid in USD and the program tells the cashier how much change to give in Euros. The program must also display how many of each bill/coin to give.
@@ -14,4 +14,4 @@ The "ChangeTest" Class simply runs some tests by inputting programmer defined nu
 This program is very simple for the user to run. The only input it needs from the user is the total price of the item the customer is wanting to buy and how many of each bills the customer paid with. After that information is entered, the program does the rest of the work for the user.
 
 ### Source code
-[Source Code](https://github.com/johnelwart/Projects/tree/main/Java%20Projects/S4_ChangeComputation_Med/src)
+[Source Code](https://github.com/johnelwart/Projects/tree/main/SWD%20Projects/S4_ChangeComputation_Med/src)
