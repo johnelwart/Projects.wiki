@@ -1,6 +1,6 @@
 [Home](Home)
 
-![](https://github.com/johnelwart/Projects/blob/main/Java%20Projects/S10_ArabicToRomanGUI_Hard/ArabicToRomanUML.png)
+![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/S10_ArabicToRomanGUI_Hard/ArabicToRomanUML.png)
 
 ### Problem Statement
 The object is to create a program that uses 2 text windows to convert Arabic numbers to roman numerals and vice versa.
@@ -14,4 +14,4 @@ The "ArabicToRoman" class simply creates and defines properties of the JFrame an
 The user of this program can enter Arabic numbers (1, 2, 3, 4...) or roman numeral (I, V, X...) into either text area and the program will do the rest of the work for them. The values have to be between 0 and 3999 however.
 
 ### Source code
-[Source Code](https://github.com/johnelwart/Projects/tree/main/Java%20Projects/S10_ArabicToRomanGUI_Hard/src)
+[Source Code](https://github.com/johnelwart/Projects/tree/main/SWD%20Projects/S10_ArabicToRomanGUI_Hard/src)
