@@ -1,6 +1,6 @@
 [Home](Home)
 
-![](https://github.com/johnelwart/Projects/blob/main/Java%20Projects/28_18_Blackjack_Hard/BlackjackUML.png)
+![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/28_18_Blackjack_Hard/BlackjackUML.png)
 
 ### Problem Statement
 This goal of this project is to create a blackjack game that uses networking to deal cards to each player and then deal additional cards to each player upon request.
@@ -12,4 +12,4 @@ The card class contains all the values of each card instance including suit, ran
 The client application has a GUI that contains two buttons to either draw a card or stand and end their turn. Until the player selects stand or they go over 21 it remains their turn. Once when of those conditions are met, it becomes the next players turn. When it is another players turn, the buttons will not do anything when clicked. The server GUI does not have buttons to draw or stand but does all of the drawing automatically and then decides when to end their turn based of conditional statements.
 
 ### Source code
-[Source Code](https://github.com/johnelwart/Projects/tree/main/Java%20Projects/28_18_Blackjack_Hard/src)
+[Source Code](https://github.com/johnelwart/Projects/tree/main/SWD%20Projects/28_18_Blackjack_Hard/src)
