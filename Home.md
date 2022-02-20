@@ -18,3 +18,6 @@
 - [Postfix Calculator](21_14_PostFixEval_Hard)
 - [Thanksgiving Optimization](S36_Thanksgiving_Hard)
 - [Team 5 SWD Project](Team_5_SWD_Project)
+
+## Embedded Systems (Spring 2022)
+- [Lab 2: Digital Stopwatch](Digital Stopwatch)
