@@ -20,4 +20,4 @@
 - [Team 5 SWD Project](Team_5_SWD_Project)
 
 ## Embedded Systems (Spring 2022)
-- [Lab 2: Digital Stopwatch](Digital Stopwatch)
+- [Lab 2: Digital Stopwatch](Digital_Stopwatch)
