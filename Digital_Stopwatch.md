@@ -1,8 +1,8 @@
-## Breadboard Picture
+# Breadboard Picture
 
-## Circuit Schematic
+# Circuit Schematic
 
-## Description
+# Description
 
-## Source code
+# Source code
 [Source code](https://github.com/johnelwart/Projects/blob/main/Embedded%20Systems%20Projects/LabTwo_main.asm)
