@@ -22,3 +22,6 @@
 ## Embedded Systems (Spring 2022)
 - [Lab 2: Digital Stopwatch](Digital_Stopwatch)
 - [Lab 3: Digital Thermometer](Digital_Thermometer)
+
+## Computer Architecture (Spring 2022)
+- [SISC Processor simulation](CISC_Processor) 
