@@ -2,7 +2,7 @@
 
 # Circuit Schematic
 
-#Description
+# Description
 ### Introduction
 
 ### How It Works
