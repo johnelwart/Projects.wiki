@@ -1,0 +1,2 @@
+# Datapath Schematic
+![image](https://user-images.githubusercontent.com/83149412/155803428-d9b5149c-308b-4976-add4-8ebfafc42d00.png)
