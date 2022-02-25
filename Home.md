@@ -24,4 +24,4 @@
 - [Lab 3: Digital Thermometer](Digital_Thermometer)
 
 ## Computer Architecture (Spring 2022)
-- [SISC Processor simulation](CISC_Processor) 
+- [SISC Processor simulation](SISC_Processor) 
