@@ -4,3 +4,4 @@
 
 # Part 2
 ### Datapath Schematic
+![image](https://user-images.githubusercontent.com/83149412/156865073-84c6cbc0-22bd-4510-8e0e-1a91beeced8e.png)
