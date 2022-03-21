@@ -199,4 +199,4 @@ delays of variable length, and we learned how a pre-scaler value can be used to 
 clock frequency, thereby changing the time elapsed until timer/counter overflows.
 
 ### Source Code
-(Click here)[https://github.com/johnelwart/Projects/blob/main/Embedded%20Systems%20Projects/Lab3-Thermometer/main.asm]
+[Click here](https://github.com/johnelwart/Projects/blob/main/Embedded%20Systems%20Projects/Lab3-Thermometer/main.asm)
