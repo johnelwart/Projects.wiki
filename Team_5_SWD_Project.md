@@ -2,6 +2,7 @@
 
 ![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/team5_swd/team5_swd.png)
 
+*** The wiki is written one of my group members ***
 ### Problem Statement
 
 The goal of this application is to develop an application that will allow individuals to register for events put on by event organizers. This application will have two types of users: individuals and organizations. Organizations are entities that have the ability to organize events and individuals can then register for those events. 
