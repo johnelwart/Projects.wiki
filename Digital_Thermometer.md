@@ -9,6 +9,7 @@ I used NI MultiSim to create the circuit schematic. The input and output probes 
 ![](https://github.com/johnelwart/Projects/blob/main/Embedded%20Systems%20Projects/Lab3-Thermometer/Lab3.png)
 
 # Description
+*** The lab report is written by my lab partner ***
 ### Introduction
 The goal of this lab was to create a microcontroller-based thermostat capable of sensing
 the current temperature, adjusting a user-input ‘desired’ temperature, and switching a light
