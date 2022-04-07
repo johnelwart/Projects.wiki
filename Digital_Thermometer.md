@@ -220,6 +220,8 @@ flag is set. In the case of the timerLoop subroutine, R28 contains the value zer
 start counting from zero each time it is reset. The justification for this starting value, as well as
 the pre-scaler value chosen is shown in the figure below.
 
+![](https://github.com/johnelwart/Projects/blob/main/Embedded%20Systems%20Projects/Lab3-Thermometer/TimeCalculations.png)
+
 As stated above, we wanted to create a timer subroutine which causes a delay of 1
 millisecond. We chose one millisecond because it is a value that can be easily extended to meet
 various other delay requirements within our program. For example, to initiate the handshake
