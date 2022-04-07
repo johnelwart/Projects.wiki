@@ -32,6 +32,7 @@ the microcontroller. All delays necessary for this lab were generated using the 
 bit timer/counter.
 
 ### How It Works
+**Hardware**
 The hardware phase consisted mainly of three parts. First, we had to ensure that we
 had I/O ports on the microcontroller connected to the correct pins (RS, E, and D0-D3) on the
 LCD, and that all pins on the LCD were properly connected to voltage and ground, as shown in
@@ -42,6 +43,7 @@ LEDs. We included current-limiting resistors in front of the BJT and each of the
 had to include capacitors on each terminal of the RPG, as well as the push button switch to
 debounce the signals that they produce.
 
+**Software**
 Our software implementation begins by configuring the three interrupt service routines
 needed for this lab. The I/O pin to which the pushbutton switch is wired (PD2) has two
 corresponding interrupts available, INT0 and PCINT18. We decided to use INT0 as the interrupt
@@ -57,6 +59,7 @@ reason, we associate 0x0008 with our interrupt service routine labeled clockwise
 with our interrupt service routine labeled counterclockwise. More details will be provided on
 the implementation of these ISRs later.
 
+**The Start Sequence**
 The first part of our program is denoted by a start tag. The purpose of this “start
 sequence” is primarily to take care of all the preliminary tasks that must be completed before
 the main loop can start executing.
@@ -95,6 +98,7 @@ the LCD should be updated, and our LED flag with zero, indicating that the LEDs 
 Finally, we call our LCDInit subroutine, which initializes the LCD, and then enter the display loop.
 More details will be provided on the implementation of LCDInit later.
 
+**The Display Loop**
 The primary purpose of the display loop is to update the information on the LCD each
 time the user interacts with the circuit. The first thing we do within the display loop is clear the
 LCD screen by writing 0x01 to the LCD as a command, utilizing the writeCommand subroutine.
@@ -110,6 +114,7 @@ and enable the PWM signal. Otherwise, the LEDs are off, so we send the string �
 and disable the PWM signal, turning the LEDs off. Once the display loop is done executing it runs
 right back into the main loop, where the program spends most of the time.
 
+**The Main Loop**
 Since this program is interrupt-driven no code needs to be written to detect user
 interaction. Thus, our main loop is very short compared to past labs. There are only three things
 which happen inside of the main loop. First, the value of the display flag, r21, is checked. If r21
@@ -119,6 +124,7 @@ clockwise, so we branch to cwDisplay, which handles the rotation. If r20 contain
 has been rotated counterclockwise, so we branch to ccwDisplay, which handles the rotation.
 Third, we branch back to the start of the main loop.
 
+**cwDisplay & ccwDisplay: Handling RPG Rotation**
 Within the main loop, if the RPG flag, r20, contains the values 0x01 or 0x02, a branch is
 taken to either cwDisplay or ccwDisplay. These two code segments handle all the logic needed
 to process a clockwise or counterclockwise rotation, respectively. Note that these are not the
@@ -136,6 +142,7 @@ The ccwDisplay code segment is identical to cwDisplay in every way, except that 
 to r18 and OCR2B, instead of subtracting. Also, the order of the two mini loops is reversed, so
 that it waits for terminal B to go back high and then terminal A to go back high.
 
+**Displaying Strings and Data to the LCD**
 All the writing to the LCD is handled within two subroutines in our program, namely
 displayString and displayData. These two subroutines are very similar; the key difference is that
 displayString is used to send several characters, while displayData is used to send only one
@@ -154,11 +161,13 @@ The displayData subroutine is very similar to displayString, except that it only
 character; there is no loop. It simply swaps the nibbles of r31, writes the bottom four bits to the
 LCD, strobes the LCD, delays for one millisecond, repeats once, and then returns.
 
+**Strobing the LCD**
 To display a character on the LCD, it must be ‘strobed’ after the character is sent.
 Strobing entails setting the enable line high, delaying for at least 230 nanoseconds, setting the
 Enable line low, and then delaying for two milliseconds. This is exactly what we do inside of the
 LCDStrobe subroutine, which gets called every time a nibble is written to the LCD.
 
+**Initializing the LCD**
 Before any data can be written to the LCD, it first needs to be initialized at the start of
 the program. This initialization process is handled within our LCDInit subroutine. The first thing
 that our LCDInit subroutine does is delays for 100 milliseconds. We then set the RS and E lines
@@ -170,6 +179,7 @@ commands 0x28, 0x08, 0x01, 0x06, and 0x0C, to set the interface, enable display/
 and home, set the cursor move direction, and turn on display, respectively. After each of the five
 commands, we call the writeCommand subroutine, which writes the command to the LCD.
 
+**Writing Commands to the LCD**
 Since we are using the four-bit mode of the LCD, the eight-bit commands need to be
 written in two separate parts. This is handled by the writeCommand subroutine. The first thing
 that this subroutine does is sets the RS line low to signal that we want to write commands and
@@ -177,6 +187,7 @@ not characters. We then swap the upper and lower nibbles of r29, where the comma
 stored, and send the bottom four bits out to the LCD. We then strobe the LCD and repeat once
 again.
 
+**Writing Commands to the LCD**
 One of the major design specifications of this lab was that the user-interaction had to be
 handled by interrupt service routines. There are three ways that users could interact with this
 circuit. Specifically, they can press the pushbutton, rotate the RPG clockwise and rotate the RPG
@@ -202,6 +213,7 @@ The counterclockwise interrupt service routine gets called whenever the RPG is r
 counterclockwise. This ISR is identical to clockwise, except that it sets r20 to 0x02, indicating
 that there has been a counterclockwise rotation.
 
+**Generating Delays**
 To generate the delays required for this lab, we one of the timer/counters built into the
 microcontroller. This is handled by the timer subroutine, which, in conjunction with the
 timerLoop subroutine, can generate delays of variable length by looping a variable number of
