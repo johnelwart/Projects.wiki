@@ -50,7 +50,7 @@ Our software implementation begins by configuring the three interrupt service ro
 needed for this lab. The I/O pin to which the pushbutton switch is wired (PD2) has two
 corresponding interrupts available, INT0 and PCINT18. We decided to use INT0 as the interrupt
 that gets triggered on a button push, since we can specify its trigger condition. As can be seen in
-figure 2, the address corresponding to INT0 is 0x0002, so we associate that address with a call to
+the figure below, the address corresponding to INT0 is 0x0002, so we associate that address with a call to
 our interrupt service routine labeled toggleLEDs. When INT0 is triggered, we will jump to that
 routine. More details will be provided on the implementation of this ISR later. The pins to which
 terminals A and B of the RPG are wired (PD7 and PC5, respectively) are associated with the
@@ -61,6 +61,7 @@ reason, we associate 0x0008 with our interrupt service routine labeled clockwise
 with our interrupt service routine labeled counterclockwise. More details will be provided on
 the implementation of these ISRs later.
 
+![](https://github.com/johnelwart/Projects/blob/main/Embedded%20Systems%20Projects/Lab4-LightMonitor/Interrupts.png)
 
 ### The Start Sequence
 The first part of our program is denoted by a start tag. The purpose of this “start
@@ -73,13 +74,11 @@ timer/counter TCNT2 to zero by writing the value 0 to TCNT2. Then, we configure 
 output. We do this because PD3 is associated with the OC2B signal, which is the output signal
 that our PWM will generate. Next, we load OCR2A with the value 200. This effectively specifies
 the TOP value to which the counter will count before resetting to zero. This is necessary to
-achieve the fixed 10kHz signal required by the lab. The mathematical reasoning for this is shown
-in figure 3. Next, we load OCR2B with the value 100. The value in OCR2B specifies the
+achieve the fixed 10kHz signal required by the lab. Next, we load OCR2B with the value 100. The value in OCR2B specifies the
 timer/counter tick that will cause the PWM signal to flip from high to low. Thus, by setting
 OCR2B to 100, we are effectively creating a signal with a duty cycle of 50%, which is one of the
 design specifications for the lab. Next, we activate the fast PWM mode with non-inverting
-output by loading TCCR2B with the hex value 0x23. Figure four shows the TCCR0B register. To
-enable fast PWM mode, bits WGM01 and WGM00 need to be set, hence the 3 in 0x23. To
+output by loading TCCR2B with the hex value 0x23. To enable fast PWM mode, bits WGM01 and WGM00 need to be set, hence the 3 in 0x23. To
 activate the non-inverting output, bit COM0B1 needs to be set, hence the 2 in 0x23. Finally, we
 set the pre-scaler to 8 by loading TCCR2B with the hex value 0x02.
 
@@ -242,6 +241,8 @@ number to start counting from), start the counter once again, and then wait unti
 flag is set. In the case of the timerLoop subroutine, R28 contains the value zero, so TCNT0 will
 start counting from zero each time it is reset. The justification for this starting value, as well as
 the pre-scaler value chosen is shown in the figure below.
+
+![](https://github.com/johnelwart/Projects/blob/main/Embedded%20Systems%20Projects/Lab4-LightMonitor/TimerCalc.png)
 
 As stated above, we wanted to create a timer subroutine which causes a delay of 1
 millisecond. We chose one millisecond because it is a value that can be easily extended to meet
