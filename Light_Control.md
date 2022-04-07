@@ -44,6 +44,7 @@ LEDs. We included current-limiting resistors in front of the BJT and each of the
 had to include capacitors on each terminal of the RPG, as well as the push button switch to
 debounce the signals that they produce.
 
+
 **Software**
 
 Our software implementation begins by configuring the three interrupt service routines
@@ -60,6 +61,7 @@ addresses corresponding to PCINT1 and PCINT2 are 0x0008 and 0x000A, respectively
 reason, we associate 0x0008 with our interrupt service routine labeled clockwise, and 0x000A
 with our interrupt service routine labeled counterclockwise. More details will be provided on
 the implementation of these ISRs later.
+
 
 **The Start Sequence**
 
@@ -101,6 +103,7 @@ the LCD should be updated, and our LED flag with zero, indicating that the LEDs 
 Finally, we call our LCDInit subroutine, which initializes the LCD, and then enter the display loop.
 More details will be provided on the implementation of LCDInit later.
 
+
 **The Display Loop**
 
 The primary purpose of the display loop is to update the information on the LCD each
@@ -118,6 +121,7 @@ and enable the PWM signal. Otherwise, the LEDs are off, so we send the string �
 and disable the PWM signal, turning the LEDs off. Once the display loop is done executing it runs
 right back into the main loop, where the program spends most of the time.
 
+
 **The Main Loop**
 
 Since this program is interrupt-driven no code needs to be written to detect user
@@ -128,6 +132,7 @@ it checks the value of the RPG flag, r20. If r20 contains 0x01, the RPG has been
 clockwise, so we branch to cwDisplay, which handles the rotation. If r20 contains 0x02, the RPG
 has been rotated counterclockwise, so we branch to ccwDisplay, which handles the rotation.
 Third, we branch back to the start of the main loop.
+
 
 **cwDisplay & ccwDisplay: Handling RPG Rotation**
 
@@ -147,6 +152,7 @@ rotation has been processed, and jump back up to the display loop to update the 
 The ccwDisplay code segment is identical to cwDisplay in every way, except that it adds
 to r18 and OCR2B, instead of subtracting. Also, the order of the two mini loops is reversed, so
 that it waits for terminal B to go back high and then terminal A to go back high.
+
 
 **Displaying Strings and Data to the LCD**
 
@@ -168,12 +174,14 @@ The displayData subroutine is very similar to displayString, except that it only
 character; there is no loop. It simply swaps the nibbles of r31, writes the bottom four bits to the
 LCD, strobes the LCD, delays for one millisecond, repeats once, and then returns.
 
+
 **Strobing the LCD**
 
 To display a character on the LCD, it must be ‘strobed’ after the character is sent.
 Strobing entails setting the enable line high, delaying for at least 230 nanoseconds, setting the
 Enable line low, and then delaying for two milliseconds. This is exactly what we do inside of the
 LCDStrobe subroutine, which gets called every time a nibble is written to the LCD.
+
 
 **Initializing the LCD**
 
@@ -188,6 +196,7 @@ commands 0x28, 0x08, 0x01, 0x06, and 0x0C, to set the interface, enable display/
 and home, set the cursor move direction, and turn on display, respectively. After each of the five
 commands, we call the writeCommand subroutine, which writes the command to the LCD.
 
+
 **Writing Commands to the LCD**
 
 Since we are using the four-bit mode of the LCD, the eight-bit commands need to be
@@ -196,6 +205,7 @@ that this subroutine does is sets the RS line low to signal that we want to writ
 not characters. We then swap the upper and lower nibbles of r29, where the command is being
 stored, and send the bottom four bits out to the LCD. We then strobe the LCD and repeat once
 again.
+
 
 **Writing Commands to the LCD**
 
@@ -223,6 +233,7 @@ duty cycle is never changed, and the LCD is never updated.
 The counterclockwise interrupt service routine gets called whenever the RPG is rotated
 counterclockwise. This ISR is identical to clockwise, except that it sets r20 to 0x02, indicating
 that there has been a counterclockwise rotation.
+
 
 **Generating Delays**
 
