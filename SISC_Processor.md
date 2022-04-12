@@ -35,5 +35,5 @@ In this part, the [test bench file](https://github.com/johnelwart/Projects/blob/
 
 ![](https://github.com/johnelwart/Projects/blob/main/Computer%20Architecture%20Project/Simulation%20Results/Part%202/waveOutput.PNG)
 
-## Source Code
+# Source Code
 [Click here](https://github.com/johnelwart/Projects/tree/main/Computer%20Architecture%20Project)
