@@ -5,7 +5,7 @@
 ## Part Description
 We were given the code for the alu, control unit, 4 bit output mux, 32 bit mux, register file, and status register by the instructor. In the sisc file we had to create wires to represent signals between components that arent declared as inputs or outputs already as well as instantiate all the components and define all the inputs and outputs of that specific component based off of its module declaration.
 
-## Waveform Screenshot
+## Testing / Simulation
 Below is a screenshot of the waveform generated when simulating the project in ModelSim. The [test bench file](https://github.com/johnelwart/Projects/blob/main/Computer%20Architecture%20Project/Simulation%20Results/Part%201/sisc_tb_p1.v) tests all the arithmetic operations including:
 * ADI - Add immediate to a register
 * ADD - Add the contents of two registers
