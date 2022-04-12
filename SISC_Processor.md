@@ -36,6 +36,7 @@ In this part, the [test bench file](https://github.com/johnelwart/Projects/blob/
 ![](https://github.com/johnelwart/Projects/blob/main/Computer%20Architecture%20Project/Simulation%20Results/Part%202/waveOutput.PNG)
 
 # Part 3
+## Datapath Schematic
 ![image](https://user-images.githubusercontent.com/83149412/163062375-af076e36-e3a9-49fa-8f02-8acd25358b55.png)
 
 ## Part Description
