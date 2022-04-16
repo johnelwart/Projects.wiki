@@ -23,6 +23,8 @@
 - [Lab 2: Digital Stopwatch](Digital_Stopwatch)
 - [Lab 3: Digital Thermometer](Digital_Thermometer)
 - [Lab 4: Light Control & Monitor](Light_Control)
+- [Lab 5: ADC / DAC Interface](C_Interface)
+- [Final Project: Passcode Door Lock](Door_Lock)
 
 ## Computer Architecture (Spring 2022)
 - [SISC Processor simulation](SISC_Processor) 
