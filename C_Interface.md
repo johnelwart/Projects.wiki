@@ -131,13 +131,13 @@ After downloading the library, the only change that needed to be made was that F
 twinmaster.c needed to be changed from 4000000UL to 16000000UL, since the clock on the
 ATMega328P is 16MHz. To initialize I2C, we simply call the library function i2c_init().
 
-### Receiving characters with USART
+### Receiving Characters With USART
 To receive characters from the Arduino terminal, we included a function called
 USART_Receive(). This function simply waits for data to be loaded into the receive buffer by
 checking the RXC0 bit. Once the buffer is loaded with data, it reads and returns the character.
 This function was provided in section 20.7.1 on page 189 of the ATMega328P data sheet.
 
-### Transmitting characters with USART
+### Transmitting Characters With USART
 To transmit characters to the Arduino terminal, we included a function called
 USART_Transmit(). This function simply waits for the USART transmit buffer to be empty by
 checking the UDRE0 bit. Once the buffer is empty, it loads the buffer with the desired character.
@@ -148,7 +148,7 @@ were able to define a function which could transmit entire strings of characters
 this function sendString, which takes in an array of characters and repeatedly calls
 USART_Transmit(), passing in each character of the string.
 
-### Implementing G function
+### Implementing G Function
 Since this project is supposed to implement three functions, we decided to modularize the
 program by defining specific functions that would be called when either ‘G’, ‘M’, or ‘S’ is read in
 within the main function. Whenever the main function reads in a ‘G’, it makes a call to a function
@@ -166,7 +166,7 @@ have the ADC value, we can use the equation shown below to solve for the voltage
 Once we have a floating-point value for the voltage, we can convert it to a string and send
 to the Arduino terminal to be displayed.
 
-### Implementing the M function
+### Implementing the M Function
 Whenever an ‘M’ character is read in the main function, a call is made to the function
 readM(). This function first reads in the comma which follows the ‘M’ and discards it. It then
 reads in and stores the next two characters of the input string. Assuming the correct format, the
@@ -183,7 +183,7 @@ times, where numIntervals is the number of intervals passed in as a parameter. A
 we send a message to the Arduino IDE of the form “t = <current time>, v = <ADC voltage
 measurement> V”, and then delay an amount of time specified by lengthIntervals parameter.
 
-### Implementing the S function
+### Implementing the S Function
 Whenever an ‘S’ character is read in the main function, a call is made to the function
 readS(). This function first reads in the comma following the ‘S’ and discards it. It then reads in
 and stores the next character, which should be the DAC channel number (0 or 1) whose voltage
@@ -200,7 +200,7 @@ then use the function specified in Table 1 of the MAX518 data sheet to calculate
 needs to be written to the DAC to produce the desired output voltage. We use the i2c_write()
 function to send that command, and then we use the i2c_stop() function to end communication.
 
-### Libraries used
+### Libraries Used
 To build this project, many libraries built into the C programming language were used.
 We used the avr/io.h library to interact with the microcontroller. We used the string.h library to
 convert floating-point values into strings via the dtostrf() function. We used the util/delay.h
