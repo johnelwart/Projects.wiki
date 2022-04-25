@@ -11,6 +11,19 @@ I used NI MultiSim to create the circuit schematic. The input and output probes 
 
 # Description
 *** The lab report is written by my lab partner ***
+
+## Contents
+* [Introduction](#Introduction)
+* [How It Works](#How-It-Works)
+  * [Hardware](#Hardware)
+  * [Software](#Software)
+  * [The Main Loop](#The-Main-Loop)
+  * [Reading and Displaying the Temperature](#Reading-and-Displaying-the-Temperature)
+  * [Interacting with the RPG and Pushbutton](#Interacting-with-the-RPG-and-Pushbutton)
+  * [Generating Delays](#Generating-Delays)
+* [Conclusion](#Conclusion)
+* [Source Code](#Source-Code)
+
 ## Introduction
 The goal of this lab was to create a microcontroller-based thermostat capable of sensing
 the current temperature, adjusting a user-input ‘desired’ temperature, and switching a light
