@@ -11,6 +11,9 @@ I used NI MultiSim to create the circuit schematic. The input and output probes 
 
 # Description
 *** The lab report is written by my lab partner ***
+
+
+
 ## Introduction
 The goal of this lab was to create a brightness-adjustable LED source, capable of turning
 on and off, as well as dimming and brightening when on. The design was to be implemented
