@@ -12,7 +12,23 @@ I used NI MultiSim to create the circuit schematic. The input and output probes 
 # Description
 *** The lab report is written by my lab partner ***
 
-
+## Contents
+* [Introduction](#Introduction)
+* [How It Works](#How-It-Works)
+  * [Hardware](#Hardware)
+  * [Software](#Software)
+  * [The Start Sequence](#The-Start-Sequence)
+  * [The Display Loop](#The-display-Loop)
+  * [The Main Loop](#The-Main-Loop)
+  * [cwDisplay & ccwDisplay](#cwDisplay-and-ccwDisplay)
+  * [Displaying Strings and Data to the LCD](#Displaying-Strings-and-Data-to-the-LCD)
+  * [Strobing the LCD](#Strobing-the-LCD)
+  * [Initializing the LCD](#Initializing-the-LCD)
+  * [Writing Commands to the LCD](#Writing-Commands-to-the-LCD)
+  * [The Interrupt Service Routines](#The-Interrupt-Service-Routines)
+  * [Generating Delays](#Generating-Delays)
+* [Conclusion](#Conclusion)
+* [Source Code](#Source-Code)
 
 ## Introduction
 The goal of this lab was to create a brightness-adjustable LED source, capable of turning
@@ -132,7 +148,7 @@ has been rotated counterclockwise, so we branch to ccwDisplay, which handles the
 Third, we branch back to the start of the main loop.
 
 
-### cwDisplay & ccwDisplay: Handling RPG Rotation
+### cwDisplay and ccwDisplay
 Within the main loop, if the RPG flag, r20, contains the values 0x01 or 0x02, a branch is
 taken to either cwDisplay or ccwDisplay. These two code segments handle all the logic needed
 to process a clockwise or counterclockwise rotation, respectively. Note that these are not the
@@ -200,7 +216,7 @@ stored, and send the bottom four bits out to the LCD. We then strobe the LCD and
 again.
 
 
-### Writing Commands to the LCD
+### The Interrupt Service Routines
 One of the major design specifications of this lab was that the user-interaction had to be
 handled by interrupt service routines. There are three ways that users could interact with this
 circuit. Specifically, they can press the pushbutton, rotate the RPG clockwise and rotate the RPG
