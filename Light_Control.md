@@ -1,7 +1,5 @@
 [Home](Home)
 
-[Description](#Description)
-
 # Breadboard Picture
 ![](https://github.com/johnelwart/Projects/blob/main/Embedded%20Systems%20Projects/Lab4-LightMonitor/Breadboard.jpg)
 
@@ -10,6 +8,8 @@ I used NI MultiSim to create the circuit schematic. The input and output probes 
 
 ![](https://github.com/johnelwart/Projects/blob/main/Embedded%20Systems%20Projects/Lab4-LightMonitor/Lab4Schematic.png)
 [Link](https://github.com/johnelwart/Projects/blob/main/Embedded%20Systems%20Projects/Lab4-LightMonitor/Lab4Schematic.png)
+
+(How It Works)[#How_It_Works)
 
 # Description
 *** The lab report is written by my lab partner ***
