@@ -8,7 +8,7 @@
 - [HW7 - Asteroids Game](https://github.com/johnelwart/Projects/tree/main/CIE%20Projects/hw7/src)
 - [HW8 - Linked List Assignment](https://github.com/johnelwart/Projects/tree/main/CIE%20Projects/hw8/src)
 
-## Software design (Fall 2021)
+## Introduction to Software design (Fall 2021)
 - [Change Computation](S4_ChangeComputation_Medium)
 - [Arabic to Roman](S10_ArabicToRomanGUI_Hard)
 - [Base Change GUI](S29_BaseChangeGUI_Medium)
@@ -26,5 +26,5 @@
 - [Lab 5: ADC / DAC Interface](C_Interface)
 - [Final Project: Passcode Door Lock](Door_Lock)
 
-## Computer Architecture (Spring 2022)
+## Computer Architecture & Organization (Spring 2022)
 - [SISC Processor simulation](SISC_Processor) 
