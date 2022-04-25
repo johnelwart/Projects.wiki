@@ -1,5 +1,7 @@
 [Home](Home)
 
+[Breadboard Picture](Breadboard-Picture)
+
 # Breadboard Picture
 ![](https://github.com/johnelwart/Projects/blob/main/Embedded%20Systems%20Projects/Lab4-LightMonitor/Breadboard.jpg)
 
