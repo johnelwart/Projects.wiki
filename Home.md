@@ -27,4 +27,10 @@
 - [Final Project: Passcode Door Lock](Door_Lock)
 
 ## Computer Architecture & Organization (Spring 2022)
-- [SISC Processor simulation](SISC_Processor) 
+- [SISC Processor simulation](SISC_Processor)
+
+## Principles of ECE Design (Fall 2022)
+(Hasn't started yet)
+
+## Electronic Circuits (Fall 2022) 
+(Hasn't started yet)
