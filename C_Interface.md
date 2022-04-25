@@ -13,6 +13,25 @@ I used NI MultiSim to create the circuit schematic. The input and output probes 
 
 # Description
 *** The lab report is written by my lab partner ***
+
+## Contents
+* [Introduction](#Introduction)
+* [How It Works](#How-It-Works)
+  * [Hardware](#Hardware)
+  * [Software](#Software)
+  * [The Main Function](#The-Main-Function)
+  * [USART Initialization](#USART-Initialization)
+  * [ADC Initialization](#ADC-Initialization)
+  * [I2C Initialization](#I2C-Initialization )
+  * [Receiving Characters With USART](#Receiving-Characters-With-USART)
+  * [Transmitting Characters With USART](#Transmitting-Characters-With-USART)
+  * [Implementing the G Function](#Implementing-the-G-Function)
+  * [Implementing the M Function](#Implementing-the-M-Function)
+  * [Implementing the S Function](#Implementing-the-S-Function)
+  * [Libraries Used](#Libraries-Used)
+* [Conclusion](#Conclusion)
+* [Source Code](#Source-Code)
+
 ## Introduction
 The goal of this lab was to build a remotely controllable analog signal/data logging
 system, capable of generating a specific output voltage (between zero and five volts), as well as
@@ -52,7 +71,7 @@ design specifications required for this lab.
 
 The planning for this project consisted of two fundamental phases: hardware and software.
 
-###
+### Hardware
 The hardware phase for this lab was relatively simple. To implement the first two
 functions (G and M), no peripheral components were needed. After configuring the ADC in
 software, we simply needed to wire the ADC input (we used PC0) to either power or ground, and
@@ -148,7 +167,7 @@ were able to define a function which could transmit entire strings of characters
 this function sendString, which takes in an array of characters and repeatedly calls
 USART_Transmit(), passing in each character of the string.
 
-### Implementing G Function
+### Implementing the G Function
 Since this project is supposed to implement three functions, we decided to modularize the
 program by defining specific functions that would be called when either ‘G’, ‘M’, or ‘S’ is read in
 within the main function. Whenever the main function reads in a ‘G’, it makes a call to a function
