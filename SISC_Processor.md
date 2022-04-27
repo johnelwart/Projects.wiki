@@ -60,9 +60,9 @@ In this part, the [test bench file](https://github.com/johnelwart/Projects/blob/
 
 ## Part Three Description
 The two goals of this part include completing the data path by adding the data memory and adding support for load and store instructions to the control unit. The second is writing a machine language program to implement 32 bit multiplication. We were given the code for the data memory and 16 bit multiplexer to complete the SISC datapath and two .data files that are used to test the multiplication program and another .data file to test the part 1 and 2 instructions as well as the new instructions for part 3 including:
-* LDX - Load register X
+* LDX - Load Indirect
 * LDA - Load accumulator
-* STX - Store register X
+* STX - Store Indirect
 * STA - Store accumulator
 
 
