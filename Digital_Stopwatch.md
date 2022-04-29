@@ -10,7 +10,7 @@ I used NI MultiSim to create the circuit schematic. The input and output probes 
 [Link](https://github.com/johnelwart/Projects/blob/main/Embedded%20Systems%20Projects/Lab2-Stopwatch/Schematic.png)
 
 # Description
-*** The lab report is written by my lab partner ***
+*** The lab report was written by my lab partner ***
 
 ## Contents
 * [Introduction](#Introduction)
