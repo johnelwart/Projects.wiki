@@ -8,7 +8,10 @@ I used NI MultiSim to create the circuit schematic. The input and output probes 
 [Link]()
 
 # Description
-*** The lab report is written by my lab partner ***
+*** The lab report was written by my lab partner ***
+
+## Contents
+
 ## Introduction
 
 ## How It Works
