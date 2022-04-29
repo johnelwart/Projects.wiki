@@ -1,3 +1,5 @@
+[Home](Home)
+
 ## Contents
 * [Part 1](#Part-1)
   * [Datapath Schematic](#Part-One-Datapath-Schematic)
