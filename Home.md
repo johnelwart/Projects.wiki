@@ -30,7 +30,12 @@
 - [SISC Processor simulation](SISC_Processor)
 
 ## Computer Science 1 (Summer 2022)
-Coming soon!
+** Coming soon! **
+- [Week 1](Week_1)
+  - 
+- [Week 2](Week_2)
+- [Week 2](Week_2)
+- [Week 2](Week_2)
 
 ## Principles of ECE Design (Fall 2022)
 Coming soon!
