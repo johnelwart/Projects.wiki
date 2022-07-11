@@ -30,7 +30,7 @@ Click the links below to go to the wiki page for each project that explains the 
 - [Final Project: Passcode Door Lock](Door_Lock)
 
 ## Computer Architecture & Organization (Spring 2022)
-Click the links below to go to the wiki page for each project that explains each part of the assignment in more detail as well as how it was tested.
+Click the link below to go to the wiki page for the project that explains each part of the assignment in more detail as well as how it was tested.
 - [SISC Processor simulation](SISC_Processor)
 
 ## Computer Science 1 (Summer 2022)
