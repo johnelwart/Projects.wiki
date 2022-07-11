@@ -29,8 +29,11 @@
 ## Computer Architecture & Organization (Spring 2022)
 - [SISC Processor simulation](SISC_Processor)
 
+## Computer Science 1 (Summer 2022)
+Coming soon!
+
 ## Principles of ECE Design (Fall 2022)
-(Hasn't started yet)
+(Class hasn't started yet)
 
 ## Electronic Circuits (Fall 2022) 
-(Hasn't started yet)
+(Class hasn't started yet)
