@@ -81,5 +81,3 @@ Coming soon!
 
 ## Electronic Circuits (Fall 2022) 
 Coming soon!
-
-[Back to top](Home)
