@@ -33,7 +33,7 @@
 Coming soon!
 
 ## Principles of ECE Design (Fall 2022)
-(Class hasn't started yet)
+Coming soon!
 
 ## Electronic Circuits (Fall 2022) 
-(Class hasn't started yet)
+Coming soon!
