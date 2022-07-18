@@ -11,15 +11,18 @@ Click the links below to go to the source code for the assignment.
 
 ## Introduction to Software design (Fall 2021)
 Click the links below to go to the wiki page for each project that explains the assignment in detail.
-- [Change Computation](S4_ChangeComputation_Medium)
-- [Arabic to Roman](S10_ArabicToRomanGUI_Hard)
-- [Base Change GUI](S29_BaseChangeGUI_Medium)
-- [Polymorphism Scoreboard](S5_Scoreboard_Hard)
-- [Amazon Order Processing](S24_AmazonOrderProcessing_Hard)
-- [Networking Blackjack Game](28_18_Blackjack_Hard)
-- [Postfix Calculator](21_14_PostFixEval_Hard)
-- [Thanksgiving Optimization](S36_Thanksgiving_Hard)
-- [Team 5 SWD Project](Team_5_SWD_Project)
+- Oral Exam 1
+  - [Change Computation](S4_ChangeComputation_Medium)
+  - [Arabic to Roman](S10_ArabicToRomanGUI_Hard)
+- Oral Exam 2
+  - [Base Change GUI](S29_BaseChangeGUI_Medium)
+  - [Polymorphism Scoreboard](S5_Scoreboard_Hard)
+  - [Amazon Order Processing](S24_AmazonOrderProcessing_Hard)
+  - [Networking Blackjack Game](28_18_Blackjack_Hard)
+  - [Postfix Calculator](21_14_PostFixEval_Hard)
+  - [Thanksgiving Optimization](S36_Thanksgiving_Hard)
+- End of Semester Team Project
+  - [Team 5 SWD Project](Team_5_SWD_Project)
 
 ## Embedded Systems (Spring 2022)
 Click the links below to go to the wiki page for each project that explains the assignment in detail, including the hardware and software components to each project.
