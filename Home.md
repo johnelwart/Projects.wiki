@@ -76,7 +76,6 @@ Click the week number links to go to the wiki page for each week that explains t
   - Homework 23: Three Recursive Problems
   - Lab 7: Flatten a List Recursively
 - [Week 8](Week_8)
-  - Homework 24: mySet Class
   - Lab 8: Building a Class
 
 ## Principles of ECE Design (Fall 2022)
