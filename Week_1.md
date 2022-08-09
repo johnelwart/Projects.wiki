@@ -20,22 +20,30 @@ a recommendation for our professors playlist
 [Source Code](https://github.com/johnelwart/Projects/blob/main/CS1%20Programs/Week%201/cableRevenue.py)
 
 ## Homework 3: Gravitational Force
-**Description:**
+**Description:** This program uses Newtons Universal Law of Gravitation to calculate the force between two bodies in Dynes.
 
 **Input(s):**
+- Mass of body 1
+- Mass of body 2
+- Distance between the two bodies
 
-**Output(s):**
+**Output(s):** The calculated force
 
-[Source Code]()
+[Source Code](https://github.com/johnelwart/Projects/blob/main/CS1%20Programs/Week%201/gravitationalForce.py)
 
 ## Homework 4: Landscape Design
-**Description:**
+**Description:** This program calculates how much area the grass and concrete part of a garden. The grass area is calculated first by multiplying the result of subtracting 4 times the width of the sidewalks from the width and the result of subtracting 3 times the width of the sidewalks from the height value.
 
 **Input(s):**
+- Garden width
+- Garden length
+- Sidewalk width
 
 **Output(s):**
+- Area of the concrete part
+- Area of the grass part
 
-[Source Code]()
+[Source Code](https://github.com/johnelwart/Projects/blob/main/CS1%20Programs/Week%201/landscapeDesign.py)
 
 ## Homework 5: Elapsed Time
 **Description:**
