@@ -19,7 +19,7 @@ Click the links below to go to the wiki page for each project that explains the 
   - [Polymorphism Scoreboard](Scoreboard)
   - [Amazon Order Processing](Amazon_Processing)
   - [Networking Blackjack Game](Blackjack_Game)
-  - [Postfix Calculator](Postfix Calculator)
+  - [Postfix Calculator](Postfix_Calculator)
   - [Thanksgiving Optimization](Thanksgiving_Optimization)
 - End of Semester Team Project
   - [Team 5 SWD Project](Team_5_SWD_Project)
