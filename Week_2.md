@@ -1,6 +1,6 @@
 [Home](Home)
 
-## Homework :
+## Homework 6:
 **Description:**
 
 **Input(s)**:
@@ -9,7 +9,7 @@
 
 [Source Code]()
 
-## Homework :
+## Homework 7:
 **Description:**
 
 **Input(s)**:
@@ -18,7 +18,7 @@
 
 [Source Code]()
 
-## Homework :
+## Homework 8:
 **Description:**
 
 **Input(s)**:
@@ -27,7 +27,7 @@
 
 [Source Code]()
 
-## Homework :
+## Homework 9:
 **Description:**
 
 **Input(s)**:
