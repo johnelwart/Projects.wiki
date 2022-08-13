@@ -18,7 +18,7 @@ Click the links below to go to the wiki page for each project that explains the 
   - [Base Change GUI](Base_Change_GUI)
   - [Polymorphism Scoreboard](Scoreboard)
   - [Amazon Order Processing](Amazon_Processing)
-  - [Networking Blackjack Game](Blackjack)
+  - [Networking Blackjack Game](Blackjack_Game)
   - [Postfix Calculator](Postfix Calculator)
   - [Thanksgiving Optimization](Thanksgiving_Optimization)
 - End of Semester Team Project
