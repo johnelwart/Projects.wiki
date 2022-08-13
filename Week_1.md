@@ -1,3 +1,5 @@
+[Home](Home)
+
 ## Homework 1: Some Good Songs
 **Description:** This is a variation of a "Hello World" program. In this one, the program prints out a song title, the artist, and a link to it on Spotify as 
 a recommendation for our professors playlist
