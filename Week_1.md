@@ -46,19 +46,27 @@ a recommendation for our professors playlist
 [Source Code](https://github.com/johnelwart/Projects/blob/main/CS1%20Programs/Week%201/landscapeDesign.py)
 
 ## Homework 5: Elapsed Time
-**Description:**
+**Description:** This program takes two 24 hour time inputs from the user and calculates the elapsed time using integer division and modulus operator. It assumes the second time is later than the first time. 
 
 **Input(s):**
+- Time one hour value
+- Time one minute value
+- Time one second value
+- Time two hour value
+- Time two minute value
+- Time two second value
 
-**Output(s):**
+**Output(s):** The elapsed time calculated by the program.
 
-[Source Code]()
+[Source Code](https://github.com/johnelwart/Projects/blob/main/CS1%20Programs/Week%201/elapsedTime.py)
 
 ## Lab 1: Driving Calculations
-**Description:**
+**Description:** This program calculates the average speed using a distance and time value from the user and using the Distance = Rate * Time formula to calculate the average speed.
 
 **Input(s):**
+- Driving distance
+- Driving time
 
-**Output(s):**
+**Output(s):** The average speed calculated by the program
 
-[Source Code]()
+[Source Code](https://github.com/johnelwart/Projects/blob/main/CS1%20Programs/Week%201/lab1_0EX1.py)
