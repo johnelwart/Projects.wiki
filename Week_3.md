@@ -39,7 +39,7 @@
 
 [Source Code](https://github.com/johnelwart/Projects/blob/main/CS1%20Programs/Week%203/nChoose2.py)
 
-## Lab 3:
+## Lab 3: Pi Approximation
 **Description:** This program estimates the value of pi using a pi approximation formula and a number of terms value given by the user. The approximation is then printed to the screen.
 
 **Input(s)**: Number of terms
