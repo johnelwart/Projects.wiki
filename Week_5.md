@@ -1,7 +1,7 @@
 [Home](Home)
 
-## Homework 17:
-**Description:**
+## Homework 17: nth Order Fibonacci Sequence
+**Description:** 
 
 **Input(s)**:
 
