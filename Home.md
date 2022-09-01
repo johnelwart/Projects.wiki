@@ -80,6 +80,3 @@ Click the week number links to go to the wiki page for each week that explains t
 
 ## Principles of ECE Design (Fall 2022)
 Coming soon!
-
-## Electronic Circuits (Fall 2022) 
-Coming soon!
