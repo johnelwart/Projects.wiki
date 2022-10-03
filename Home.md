@@ -79,4 +79,4 @@ Click the week number links to go to the wiki page for each week that explains t
   - Lab 8: Building a Class
 
 ## Principles of ECE Design (Fall 2022)
-Coming soon!
+- [Wireless Thermometer](Wireless_Thermometer)
