@@ -510,4 +510,5 @@ to successfully integrate what was needed.
 
 # Source Code
 * [Java Code](https://github.com/johnelwart/Projects/tree/main/Senior%20Design%20Projects/Lab1-WirelessThermometer/JavaFXLab1/src/main/java/com/example/lab1)
-* [Arduino Code](https://github.com/johnelwart/Projects/tree/main/Senior%20Design%20Projects/Lab1-WirelessThermometer/ArduinoLab1)
+* [Arduino Transmitter Code](https://github.com/johnelwart/Projects/tree/main/Senior%20Design%20Projects/Lab1-WirelessThermometer/ArduinoLab1/Lab1)
+* [Arduino Receiver Code](https://github.com/johnelwart/Projects/tree/main/Senior%20Design%20Projects/Lab1-WirelessThermometer/ArduinoLab1/ReceiverCode)
