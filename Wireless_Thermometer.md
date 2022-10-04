@@ -89,7 +89,37 @@ will be displayed to the graph. For example, units, axis names, and spacing. We 
 from the “chart.NumberAxis” library. The last object created is an array list of doubles named
 “xDataPoints” that is used to hold our specific X and Y coordinates.
 
-![image](https://user-images.githubusercontent.com/83149412/193701995-175b36fe-9997-4f5a-8ad9-28be8c5bded6.png)
+```java
+public class HelloApplication extends Application {
+    final int WINDOW_SIZE = 300; // Setting how many data points we want to keep track of
+    public String currUnit = "\u00B0F"; // Default unit is F, ASCII code for the degree symbol
+    public boolean isF = true; // Boolean to remind us what the current unit is
+    public TempBufferReading buffer = new TempBufferReading(); // Buffer object to read data from a file
+    public TextField text = new TextField();
+    public Label currMinDisplay = new Label(); // All JavaFX components
+    public Label currMaxDisplay = new Label();
+    public Label currPhoneDisplay = new Label();
+    public TextField minUpdate = new TextField();
+    public TextField maxUpdate = new TextField();
+    public TextField phoneUpdate = new TextField();
+    public static final String ACCOUNT_SID = System.getenv("TWILIO_ACCOUNT_SID"); // Twilio verification setup
+    public static final String AUTH_TOKEN = System.getenv("TWILIO_ACCOUNT_AUTH");
+    public static final String PHONE = System.getenv("TWILIO_ACCOUNT_PHONE");
+    public boolean textSent = false;
+    public Button updateButton = new Button();
+    public Button button = new Button();
+    BorderPane layout = new BorderPane();
+    FlowPane information = new FlowPane(Orientation.VERTICAL); // Organizing components
+    final NumberAxis xAxis = new NumberAxis();
+    final NumberAxis yAxis = new NumberAxis();
+    List<Double> xDataPoints = new ArrayList<Double>();
+    public double currMax = 90.0; // Default temperature values and phone number
+    public double currMin = 50.0;
+    public String currPhone = "5632759872";
+    private ScheduledExecutorService scheduledExecutorService;
+    public HelloApplication() throws 
+    }
+```
 
 **Figure 1:** Object definitions
 
@@ -111,7 +141,12 @@ points in xDataPoints all are modified from C to F or F to C using the appropria
 However, since these data points are doubles, some very nasty data points arise from
 multiplication and division for converting. Figure 2 expresses our solution.
 
-![image](https://user-images.githubusercontent.com/83149412/193702229-511ce185-ae98-4e45-bfa7-47af96cfd317.png)
+```java
+double val = (5.0 / 9.0) * (currMin - 32.0);
+val = val * 100;
+val = Math.round(val);
+currMin = val / 100;
+```
 
 **Figure 2:** Temperature data calculations
 
@@ -145,7 +180,25 @@ what the max and min temperature limits are, and sends the appropriate text mess
 current temperature is above the max, or below the min set temperature limit. Figure 3 below
 shows a snippet of this simple but crucial function.
 
-![image](https://user-images.githubusercontent.com/83149412/193702487-3c859631-ad00-43ed-b572-1012c2017a79.png)
+```java
+public void checkLimits(){ // Function used to tell when to send a text message
+    if ((xDataPoints.get(xDataPoints.size() -1) > currMax) && (!textSent) && (xDataPoints.get(xDataPoints.size() -1) != -200.0)){
+        sendMessage(currPhone, "TEMPERATURE HAS EXCEEDED MAX LIMIT");
+        textSent = true;
+        }
+
+    if ((xDataPoints.get(xDataPoints.size() -1) < currMin) && (!textSent) && (xDataPoints.get(xDataPoints.size() -1) != -200.0)) {
+        sendMessage(currPhone, "TEMPERATURE HAS EXCEEDED MIN LIMIT");
+        textSent = true;
+        }
+
+    if (textSent){
+        if ((xDataPoints.get(xDataPoints.size() -1) < currMax) && (xDataPoints.get(xDataPoints.size() -1) > currMin) ) {
+            textSent = false;
+            }
+        }
+    }
+```
 
 **Figure 3:** Function for checking temperature limits
 
@@ -167,7 +220,19 @@ all of the declared objects and components. There is also a nested thread within
 function that runs every one second to live update the graph. By default, when first running this
 application, the current unit is set to Fahrenheit as depicted in Figure 4.
 
-![image](https://user-images.githubusercontent.com/83149412/193702575-72409e19-96bc-4056-ab7c-e2e72b97627e.png)
+```java
+yAxis.setAutoRanging(false); // Configuring axis information
+xAxis.setAutoRanging(false);
+xAxis.setLowerBound(-300.
+xAxis.setUpperBound(0.0);
+xAxis.setAnimated(false); // axis animations are removed
+yAxis.setLabel("Temperature in " + currUnit);
+yAxis.setTickUnit(5);
+xAxis.setForceZeroInRange(true);
+yAxis.setLowerBound(50.0);
+yAxis.setUpperBound(122.0);
+yAxis.setAnimated(false); // axis animations are removed
+```
 
 **Figure 4:** Main body for declaring objects and components
 
@@ -183,7 +248,16 @@ Now that the graph is set up to the specifications, the next step is to create t
 will continuously run and update the overall state of the program. The creation of that thread is
 shown below in Figure 5.
 
-![image](https://user-images.githubusercontent.com/83149412/193702713-96f51623-7548-4588-981b-aedeb594bc90.png)
+```java
+// setup a scheduled executor to periodically put data into the chart
+ScheduledExecutorService scheduledExecutorService;
+scheduledExecutorService = Executors.newSingleThreadScheduledExecutor();
+scheduledExecutorService.scheduleAtFixedRate(() -> { // Creating thread to independently run every second
+      Platform.runLater(() -> {
+                                    ...
+}, 0, 1, TimeUnit.SECONDS); // Runs thread every one second
+```
+
 
 **Figure 5:** Function for continuously updating program state
 
@@ -202,7 +276,13 @@ which meant that the sensor was unplugged, or “85” signifying that our USB c
 being established. To avoid improper data being added to the graph, we added the following
 value checking below in Figure 6.
 
-![image](https://user-images.githubusercontent.com/83149412/193702809-4093c647-cbc7-44bf-a8e6-733156777ad1.png)
+```java
+if ((tempTemp.contains("-127")) || tempTemp.contains("85")) { // Setting custom message for when temperature sensor throws error
+     text.setText("Current Temperature: NO DATA PROVIDED");
+     series.getData().add(new XYChart.Data<>(0, -200.0));
+     xDataPoints.add(-200.0);
+     }
+```
 
 **Figure 6** Value checking for improper data
 
@@ -218,7 +298,17 @@ run until the application is closed, constantly updating our live line chart.
 Finally, outside of the thread, are all of our created components being added to the screen.
 This process is shown below in Figure 7.
 
-![image](https://user-images.githubusercontent.com/83149412/193702908-df6bc1ca-b670-4ee7-90aa-3d68b662c837.png)
+```java
+information.setVgap(10.0);
+information.getChildren().addAll(button, currMinDisplay, minUpdate, currMaxDisplay, maxUpdate,  currPhoneDisplay, phoneUpdate, updateButton);
+layout.setCenter(lineChart); // Adding all components to window with configurations
+layout.setLeft(information);
+layout.setTop(text);
+Scene scene = new Scene(layout, 1000, 800);
+primaryStage.setScene(scene);
+// show the stage
+primaryStage.show();
+```
 
 **Figure 7:** Adding components to the screen
 
