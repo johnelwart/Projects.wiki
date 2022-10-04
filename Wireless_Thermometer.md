@@ -1,3 +1,21 @@
+# Contents
+* [Hardware Used](#Hardware-Used)
+* [Hardware](#Hardware)
+* [Software](#Software)
+  * [Java Code](#Java-Code)
+  * [Arduino Code](#Arduino-Code)
+* [Hardware Schematics](#Hardware-Schematics)
+  * [Transmitter](#Transmitter)
+  * [Receiver](#Receiver)
+* [Breadboard Pictures](#Breadboard-Pictures)
+  * [Transmitter](#Transmitter-Picture)
+  * [Receiver](#Receiver-Picture)
+* [Design Process and Experimentation](#Design-Process-and-Experimentation)
+  * [Hardware Design Process](#Hardware-Design-Process)
+  * [Software Design Process](#Software-Design-Process)
+* [Project Retrospective](#Project-Retrospective)
+* [Test Plan](#Test-Plan)
+
 # Hardware Used
 | Item   | Quantity | Data Sheet| Description      |
 |--------|:--------:|-----------|------------------|
@@ -40,7 +58,7 @@ ATMega328p as the supply to our power rails and then set this pin low when our s
 flipped.
 
 # Software
-## Java code
+## Java Code
 The interface we designed our system around was JavaFX in Java. We chose this
 interface because we were easily able to design a graph that satisfied all of the listed design
 criteria. The first step in creating our web interface was to create and initialize all of the
@@ -257,11 +275,11 @@ blocks of code in multiple places.
 ![image](https://user-images.githubusercontent.com/83149412/193703268-c3f270b3-fcae-42b2-b151-ef1fa3f8ee3c.png)
 
 # Breadboard Pictures
-## Transmitter
+## Transmitter Picture
 
 ![image](https://user-images.githubusercontent.com/83149412/193703349-199a6e66-e69b-49a2-9b3d-da024ca26156.png)
 
-## Receiver
+## Receiver Picture
 
 ![image](https://user-images.githubusercontent.com/83149412/193703373-fe21dbfe-e913-4fb4-ba16-05c1a23b9c82.png)
 
@@ -269,7 +287,7 @@ blocks of code in multiple places.
 
 ![image](https://user-images.githubusercontent.com/83149412/193703483-d2a0b24c-85c9-46db-8067-26d2386204cb.png)
 
-# Design Process & Experimentation
+# Design Process and Experimentation
 ## Hardware Design Process
 The Bluetooth functionality was tricky to get working the way we needed it to. After
 some brief research we decided to go with the HM-10 Bluetooth module to hopefully
