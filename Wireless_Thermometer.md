@@ -255,7 +255,9 @@ ScheduledExecutorService scheduledExecutorService;
 scheduledExecutorService = Executors.newSingleThreadScheduledExecutor();
 scheduledExecutorService.scheduleAtFixedRate(() -> { // Creating thread to independently run every second
       Platform.runLater(() -> {
+
                                     ...
+
 }, 0, 1, TimeUnit.SECONDS); // Runs thread every one second
 ```
 
