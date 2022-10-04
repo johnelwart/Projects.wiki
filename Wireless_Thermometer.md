@@ -1,3 +1,5 @@
+[Home](Home)
+
 # Contents
 * [Hardware Used](#Hardware-Used)
 * [Hardware](#Hardware)
