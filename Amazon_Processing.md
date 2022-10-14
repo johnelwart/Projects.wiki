@@ -2,7 +2,7 @@
 
 ![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/S24_AmazonOrderProcessing_Hard/AmazonOrderProcessingUML.png)
 
-![image](https://user-images.githubusercontent.com/83149412/195733888-1d6919c3-3447-43cd-b8b6-51b41fa89c5c.png)
+![image](https://user-images.githubusercontent.com/83149412/195735618-87819e66-fe89-401d-a092-32b574d1610f.png)
 
 ### Problem Statement
 The goal of this project is to emulate an order processing program that processes a list of orders read in from an external file and sort them as they go through each step of the order process.
