@@ -45,6 +45,34 @@ By double clicking on an event, the user can go to an Event detail page, which a
 
 The user can now log out by clicking on the logout button on the organization homepage. If they want to sign back in, they just need to enter their username and password.
 
+### Components of this application
+The program starts on the login page where the user can either log in with their credentials or register a new account
+
+![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/team5_swd/JavaFX_Screenshots/Login.png)
+
+If the user needs to create a new account, they are taken to the registration page. On this page they are able to choose between making a personal account or an organization account. If they leave the box unchecked, the user can enter their first and last name, birthday, and a desired username and password. If they check the box, the last name and date of birth box are disabled and the first name text box becomes a organization name box.
+
+![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/team5_swd/JavaFX_Screenshots/Registration.png)
+
+If the user enters credentials that belong to a personal account, the user is taken to the personal account homepage. On this page there are three tabs: Profile, Edit Information, and COVID Info.
+* On the profile page, the users account information is displayed as well as a list of all the events the user is registered for as well as all the events that are open for registration.
+* On the Edit Information page, The user is able to change their first name, last name, password, and date of birth.
+* On the COVID Info page, the user can enter the ID on their vaccine card and also add their most recent negative test.
+
+![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/team5_swd/JavaFX_Screenshots/UserHPProfile.png)
+
+![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/team5_swd/JavaFX_Screenshots/UserHPUpdate.png)
+
+![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/team5_swd/JavaFX_Screenshots/UserHPInfo.png)
+
+If the credentials entered in the login page are for an organization account then the user is redirected to a page where it lists all the events that the organization is currently offering and also provides fields to create a new event for the organization.
+
+![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/team5_swd/JavaFX_Screenshots/OrgHP.png)
+
+If the user clicks on an event in the list it will bring up details for that event. For a personal account they can see the details of that event and everyone that is attending. For an organization account, they are able to edit the details of the event. All of this happens using one screen with code that edits the contents on the screen based on who clicks on it.
+
+![](https://github.com/johnelwart/Projects/blob/main/SWD%20Projects/team5_swd/JavaFX_Screenshots/Details.png)
+
 ### Source Code
 
 [Source Code](https://github.com/johnelwart/Projects/tree/main/SWD%20Projects/team5_swd/src)
