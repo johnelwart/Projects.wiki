@@ -80,5 +80,5 @@ Click the week number links to go to the wiki page for each week that explains t
 
 ## Principles of ECE Design (Fall 2022)
 Click the links below to go to the wiki page for each project that explains the assignment in detail, including the hardware and software components to each project.
-- [Wireless Thermometer](Wireless_Thermometer)
-- [IR Transmitter](IR_Transmitter)
+- [Lab 1: Wireless Thermometer](Wireless_Thermometer)
+- [Lab 2: IR Transmitter](IR_Transmitter)
