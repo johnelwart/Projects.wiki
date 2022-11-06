@@ -1,13 +1,13 @@
 ## Computers in Engineering (Spring 2021)
 Click the links below to go to the source code for the assignment.
-- [HW1 - Blackjack Dice Game](https://github.com/johnelwart/Projects/blob/main/CIE%20Programs/Homework%201/src/main.cpp)
-- [HW2 - Mathematical Matrix Implementation](https://github.com/johnelwart/Projects/tree/main/CIE%20Programs/Homework_2/src)
-- [HW3 - Student Seat Assigner](https://github.com/johnelwart/Projects/tree/main/CIE%20Programs/Homework_3/src)
-- [HW4 - Xonix Game](https://github.com/johnelwart/Projects/tree/main/CIE%20Programs/hw4/src)
-- [HW5 - Second Game GUI](https://github.com/johnelwart/Projects/tree/main/CIE%20Programs/hw5/src)
-- [HW6 - Polymorphism Assignment](https://github.com/johnelwart/Projects/tree/main/CIE%20Programs/hw6/src)
-- [HW7 - Asteroids Game](https://github.com/johnelwart/Projects/tree/main/CIE%20Programs/hw7/src)
-- [HW8 - Linked List Assignment](https://github.com/johnelwart/Projects/tree/main/CIE%20Programs/hw8/src)
+- [Homework 1: Blackjack Dice Game](https://github.com/johnelwart/Projects/blob/main/CIE%20Programs/Homework%201/src/main.cpp)
+- [Homework 2: Mathematical Matrix Implementation](https://github.com/johnelwart/Projects/tree/main/CIE%20Programs/Homework_2/src)
+- [Homework 3: Student Seat Assigner](https://github.com/johnelwart/Projects/tree/main/CIE%20Programs/Homework_3/src)
+- [Homework 4: Xonix Game](https://github.com/johnelwart/Projects/tree/main/CIE%20Programs/hw4/src)
+- [Homework 5: Second Game GUI](https://github.com/johnelwart/Projects/tree/main/CIE%20Programs/hw5/src)
+- [Homework 6: Polymorphism Assignment](https://github.com/johnelwart/Projects/tree/main/CIE%20Programs/hw6/src)
+- [Homework 7: Asteroids Game](https://github.com/johnelwart/Projects/tree/main/CIE%20Programs/hw7/src)
+- [Homework 8: Linked List Assignment](https://github.com/johnelwart/Projects/tree/main/CIE%20Programs/hw8/src)
 
 ## Introduction to Software design (Fall 2021)
 Click the links below to go to the wiki page for each project that explains the assignment in detail.
