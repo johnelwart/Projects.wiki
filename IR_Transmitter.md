@@ -363,7 +363,7 @@ followed the software design flow depicted in Figure 15 above.
 |9|Move the receiver beyond its capable range and then move it back within its capable range|The LED should turn on when the receiver is out of range and stay on until it is back in range|Pass|N/A|
 |10|Move the receiver out of range|One text should be sent every time the receiver is out of range but not interrupted|Pass|N/A|
 
-# Project Retrospectives
+# Project Retrospective
 The outcome of this lab was a success. We were able to successfully filter the 2.1kHz signal and output a proper 5V or 0V to the Arduino. Along with filtering for the 2.1kHz signal, we were able to filter out noise like the 120Hz lamp and work over a distance of over 3 feet with or without the lamp. Hardware aside, our software worked seamlessly with our circuit. At ranges over 3 feet with or without the lamp, our software was able to send a text message and enable the LED whenever a signal interference occurred at minimal delay. We were able to avoid spam texting a user, and kept the LED on for the entirety of the interference but only sent one text per interference.
 
 One aspect of the lab that we would have hoped to improve on was the lamp filtering. We were able to place the lamp a short 5.5 inches from our photo-transistor and still get a transmission range of over 3 feet. However, in the future we would have liked to have added some software filtering, and gain adjustment to our circuit in order to bring the 120Hz lamp even closer without any interference. Time was the main factor for not reaching this goal.
