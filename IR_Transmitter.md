@@ -3,20 +3,21 @@
 # Contents
 * [Hardware Used](#Hardware-Used)
 * [Hardware](#Hardware)
-* [Software](#Software)
-  * [Java Code](#Java-Code)
-  * [Arduino Code](#Arduino-Code)
 * [Hardware Schematics](#Hardware-Schematics)
   * [Transmitter](#Transmitter)
   * [Receiver](#Receiver)
 * [Breadboard Pictures](#Breadboard-Pictures)
   * [Transmitter](#Transmitter-Picture)
   * [Receiver](#Receiver-Picture)
+* [Software](#Software)
+  * [Arduino Code](#Arduino-Code)
+  * [Java Code](#Java-Code)
+  * [Software Flow Diagram](#Software-Flow-Diagram)
 * [Design Process and Experimentation](#Design-Process-and-Experimentation)
-  * [Hardware Design Process](#Hardware-Design-Process)
-  * [Software Design Process](#Software-Design-Process)
-* [Project Retrospective](#Project-Retrospective)
+  * [Hardware](#Hardware)
+  * [Software](#Software)
 * [Test Plan](#Test-Plan)
+* [Project Retrospective](#Project-Retrospective)
 * [Source Code](#Source-Code)
 
 # Hardware Used
@@ -376,3 +377,7 @@ Our group was split into two teams, namely the hardware team and the software te
 ![image](https://user-images.githubusercontent.com/83149412/201214547-887dbd9b-73e3-42bb-8cb4-cd5d4afa5a8d.png)
 
 **Figure 17:** Actual Gantt chart
+
+# Source Code
+* [Java Code]()
+* [Arduino Code]()
