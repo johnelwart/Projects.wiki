@@ -14,8 +14,8 @@
   * [Java Code](#Java-Code)
   * [Software Flow Diagram](#Software-Flow-Diagram)
 * [Design Process and Experimentation](#Design-Process-and-Experimentation)
-  * [Hardware](#Hardware)
-  * [Software](#Software)
+  * [Hardware Design Process](#Hardware-Design-Process)
+  * [Software Design Process](#Software-Design-Process)
 * [Test Plan](#Test-Plan)
 * [Project Retrospective](#Project-Retrospective)
 * [Source Code](#Source-Code)
@@ -299,7 +299,7 @@ order. The final string created is then sent to our texting function to be sent.
 **Figure 15:** Software Design Diagram
 
 # Design Process and Experimentation
-## Hardware
+## Hardware Design Process
 Our hardware design process for this lab consisted of initially designing a filter on
 Analog Filter Wizard and then building the circuit and testing it. We very quickly realized that
 this was not the best approach. Our first design was a 4th order two stage filter which ended up
@@ -334,7 +334,7 @@ sensitivity to light so it was necessary to find a sort of happy medium. Althoug
 been better solutions or better design choices, our group learned a great deal about the different
 styles of filtering and the different ways to process signals.
 
-## Software
+## Software Design Process
 The software design choices were very simple and straightforward because of the
 experience we already had in the first lab. We already knew how to send texts, the only aspect we had to partially research was a better way to read data from a COM port. Once we figured out how to accomplish that task more efficiently, the software process was very straightforward.
 
