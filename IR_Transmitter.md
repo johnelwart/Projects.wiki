@@ -173,7 +173,7 @@ another pin that was connected to an LED/Buzzer.
 
 **Figure 9:** Transmitter
 
-##Receiver Picture
+## Receiver Picture
 
 ![image](https://user-images.githubusercontent.com/83149412/201208923-609d6cdd-f908-4990-802f-01077abfae17.png)
 
