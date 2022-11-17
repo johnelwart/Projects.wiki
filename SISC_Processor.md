@@ -77,7 +77,38 @@ For this part, the [test bench file](https://github.com/johnelwart/Projects/blob
 
 To convert my assembly language code to machine code, I used the guidelines our instructor gave us for this Instruction Set Architecture shown below
 
-![image](https://user-images.githubusercontent.com/83149412/202349969-5d78d259-f52e-4708-bccc-ed3876ae71c6.png)
+![image](https://user-images.githubusercontent.com/83149412/202350451-e8da0ead-7066-4212-a1fb-bdc18bd641b8.png)
+
+| Instruction | Operation | Format | Opcode | MM/CC | Function |
+|:-----------:|-----------|:------:|:------:|:-----:|:--------:|
+|NOP|None|3|0b0000 / 0x0|N/A|N/A|
+|ADI|Rd ← Rs + (sign ext.) imm|2|0b1000 / 0x8|ob1000 / 0x8|N/A|
+|ADD|Rd ← Rs + Rt|1|0b1000 / 0x8|0b0000 / 0x0|0b0001 / 0x1|
+|SUB|Rd ← Rs – Rt|1|0b1000 / 0x8|0b0000 / 0x0|0b0010 / 0x2|
+|NOT|Rd ← ~Rs|1|0b1000 / 0x8|0b0000 / 0x0|0b0100 / 0x4|
+|OR|Rd ← Rs ∨ Rt|1|0b1000 / 0x8|0b0000 / 0x0|0b0101 / 0x5|
+|AND|Rd ← Rs ∧ Rt|1|0b1000 / 0x8|0b0000 / 0x0|0b0110 / 0x6|
+|XOR|Rd ← Rs ⊕ Rt|1|0b1000 / 0x8|0b0000 / 0x0|0b0111/ 0x7|
+|RTR|Rd ← Rs ⋗ [Rt]|1|0b1000 / 0x8|0b0000 / 0x0|0b1000 / 0x8|
+|RTL|Rd ← Rs ⋖ [Rt]|1|0b1000 / 0x8|0b0000 / 0x0|0b1001 / 0x9|
+|SHR|Rd ← Rs >> [Rt]|1|0b1000 / 0x8|0b0000 / 0x0|0b1010 / 0xA|
+|SHL|Rd ← Rs << [Rt]|1|0b1000 / 0x8|0b0000 / 0x0|0b1011 /0xB|
+|BRA|PC ← target (if taken)|3|0x4|CC|N/A|
+|BRR|PC ← (PC+1) + offset (if taken)|3|0x5|CC|N/A|
+|BNE|PC ← target (if taken)|3|0x6|CC|N/A|
+|BNR|PC ← (PC+1) + offset (if taken)|3|0x7|CC|N/A|
+|LDX|Rd ← Mem[Rs + imm]|2|0b0001 / 0x1|0b1000 / 0x8|N/A|
+|LDA|Rd ← Mem[imm]|2|0b0001 / 0x1|0b0000 / 0x0|N/A|
+|LDP|Rd ← Mem[Rs + imm]<br>Rs ← Rs + imm|2|0b0001 / 0x1|0b1001 / 0x9|N/A|
+|LDR|Rd ← Mem[Rs]<br>Rs ← Rs + imm|2|0b0001 / 0x1|0b0001 / 0x1|N/A|
+|STX|Mem[Rs + imm] ← Rd|2|0b0010 / 0x2|0b1000 / 0x8|N/A|
+|STA|Mem[imm] ← Rd|2|0b0010 / 0x2|0b0000 / 0x0|N/A|
+|STP|Mem[Rs + imm] ← Rd<br>Rs ← Rs + imm|2|0b0010 / 0x2|0b1001 / 0x9|N/A|
+|STR|Mem[Rs] ← Rd<br>Rs ← Rs + imm|2|0b0010 / 0x2|0b0001 / 0x1|N/A|
+|SWP|Rs ← Rd<br>Rd ← Rs|2|0b0011 / 0x3|N/A|N/A|
+|HLT|Execution stops|3|0b1111 / 0xF|N/A|N/A|
+
+<br><br>
 
 ![](https://github.com/johnelwart/Projects/blob/main/Computer%20Architecture%20Project/Simulation%20Results/Part%203/waveOutput.PNG)
 
