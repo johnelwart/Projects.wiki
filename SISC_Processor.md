@@ -82,7 +82,7 @@ To convert my assembly language code to machine code, I used the guidelines our 
 | Instruction | Operation | Format | Opcode | MM/CC | Function |
 |:-----------:|-----------|:------:|:------:|:-----:|:--------:|
 |NOP|None|3|0b0000 / 0x0|N/A|N/A|
-|ADI|Rd ← Rs + (sign ext.) imm|2|0b1000 / 0x8|ob1000 / 0x8|N/A|
+|ADI|Rd ← Rs + (sign ext.) imm|2|0b1000 / 0x8|0b1000 / 0x8|N/A|
 |ADD|Rd ← Rs + Rt|1|0b1000 / 0x8|0b0000 / 0x0|0b0001 / 0x1|
 |SUB|Rd ← Rs – Rt|1|0b1000 / 0x8|0b0000 / 0x0|0b0010 / 0x2|
 |NOT|Rd ← ~Rs|1|0b1000 / 0x8|0b0000 / 0x0|0b0100 / 0x4|
