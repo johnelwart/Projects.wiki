@@ -27,6 +27,8 @@ In the home.html, you are introduced to Team Binary Beasts. There is a “Learn 
 
 **Figure 1:** Home page
 
+<br>
+
 ```html
 <body>
 <section class="header">
@@ -46,9 +48,13 @@ In the home.html, you are introduced to Team Binary Beasts. There is a “Learn 
 ```
 **Figure 2:** HTML code for the navigation bar and home page image with "Learn More" button
 
+<br>
+
 ![image](https://user-images.githubusercontent.com/83149412/205474625-7b355b58-f436-42c8-be30-e64767592b5b.png)
 
 **Figure 3:** home page continued on scroll down
+
+<br>
 
 ```html
 <section class="about">
@@ -83,6 +89,8 @@ In the home.html, you are introduced to Team Binary Beasts. There is a “Learn 
 ```
 **Figure 4:** HTML code for the "Meet the Team" row that displays each team member
 
+<br>
+
 ```html
 <section class="footer">
     <div class="icons">
@@ -104,6 +112,8 @@ In the home.html, you are introduced to Team Binary Beasts. There is a “Learn 
 ```
 **Figure 5:** HTML code for the footer of the home page with media icons
 
+<br>
+
 ```css
 /* background image */
 .header{
@@ -116,6 +126,8 @@ In the home.html, you are introduced to Team Binary Beasts. There is a “Learn 
 }
 ```
 **Figure 6:** CSS styling for the home page image
+
+<br>
 
 ```css
 /* making the button to 'Learn More' look like an actual button and not just a hyperlink */
@@ -138,6 +150,8 @@ In the home.html, you are introduced to Team Binary Beasts. There is a “Learn 
 }
 ```
 **Figure 7:** CSS styling for the "Learn more" button
+
+<br>
 
 ```css
 /* logo image in corner */
@@ -189,15 +203,21 @@ nav img{
 ```
 **Figure 8:** CSS styling for the navigation bar
 
+<br>
+
 In the about.html, there is code regarding the team as a whole. There is a small paragraph on the page that describes the team. Again, you may click on any team member’s photo to navigate to their respective page. On the about page and each individual team member’s page, you can navigate back to the home page in two ways. One way is by clicking the team logo in the upper left corner. Another way is by clicking “Home” on the navigation bar in the upper right corner.
 
 ![image](https://user-images.githubusercontent.com/83149412/205474790-d84fc3c2-c2df-4503-8156-ebbfd4417929.png)
 
 **Figure 9:** About page
 
+<br>
+
 ![image](https://user-images.githubusercontent.com/83149412/205474818-babfd089-3921-477e-a26f-4123768eed64.png)
 
 **Figure 10:** About page continued on scroll down
+
+<br>
 
 ```html
 <section class="aboutheader">
@@ -256,6 +276,8 @@ In the about.html, there is code regarding the team as a whole. There is a small
 ```
 **Figure 11:** HTML code for the about page
 
+<br>
+
 ```css
 <style>
      .container {
@@ -281,6 +303,8 @@ In the about.html, there is code regarding the team as a whole. There is a small
 ```
 **Figure 12:** CSS styling for the about page
 
+<br>
+
 In the isaac.html, john.html, pamela.html, and mitch.html, there is code for each individual team member’s page. The only difference between the four is the content displayed on the page: the header image, the embedded pictures, and the text descriptions that go with those pictures. For this report, the example that will be used is John’s page.
 
 When you navigate to John’s page, you are greeted with a small description of John: his major, hometown, and interests. When you scroll down, you can read through his interests and view the embedded pictures to go along with them. At the bottom of the page, you can comment your thoughts. Again, you can navigate to the home and about pages by utilizing the navigation bar.
@@ -288,6 +312,8 @@ When you navigate to John’s page, you are greeted with a small description of 
 ![image](https://user-images.githubusercontent.com/83149412/205475049-6eda09a3-71eb-4177-a61d-2b6f29e92d61.png)
 
 **Figure 13:** Johns personal page including the CommentBox feature
+
+<br>
 
 ```html
 <section class="johnheader">
@@ -310,6 +336,8 @@ When you navigate to John’s page, you are greeted with a small description of 
 </section>
 ```
 **Figure 14:** HTML code for Johns header
+
+<br>
 
 ```html
 <section>
@@ -357,6 +385,8 @@ When you navigate to John’s page, you are greeted with a small description of 
 ```
 **Figure 15:** HTML code for Johns text descriptions, embedded figures, and CommentBox
 
+<br>
+
 ### CommentBox
 The first step of setting up the comment feature was setting up a new project on the [commentbox.io](commentbox.io) website. To do this you had to pick a name for your project, enter the domain of the project, and then choose how you wanted comments approved (automatically or manually by an admin account). For this project, we decided to have comments approved automatically. After setting up the project, CommentBox gives you a project ID and an HTML snippet to put in your code with the ID in the snippet. Then, you simply paste that snippet of code wherever you want a comment box. CommentBox provides everything for you and creating your own comment area with HTML and CSS is not needed.
 
@@ -366,6 +396,8 @@ Heroku is a cloud platform that lets developers deploy and manage code to run ap
 ![image](https://user-images.githubusercontent.com/83149412/205475193-de790cd3-9e6c-466f-9497-c544a97e6e10.png)
 
 **Figure 16:** Website flow
+
+<br>
 
 # Design Process and Experimentation
 ### Software Design Process
@@ -389,12 +421,18 @@ Every team member had some sort of role for this lab. Pamela did a great job wit
 Overall, there was a fairly even distributed workload between each member. Aside from the initial creation of the site, every team member did their own pages. Below is a screenshot from Github indicating the number of commits each team member did. Although it says John only has three commits, every team member did commits differently. For example, Isaac has a significantly higher amount of commits because whenever Heroku was to be updated with new code, Isaac had to commit to his local main branch every time. The size of the commits are important as well. Someone may have 50 lines of code for a commit, while someone else may have 10 lines of code for a single commit.
 
 ![image](https://user-images.githubusercontent.com/83149412/205475284-c52f8117-db50-4058-9ded-310af0ac3bb5.png)
+
 **Figure 17:** Project contributions
+
+<br>
 
 For project management, our group used an agile approach. We would start with a plan and then design and develop that plan. After the design and development stage, we would move forward to the testing and deployment stage to make sure we were satisfying the requirements for this lab. After deploying the current website to Heroku, we reviewed and reflected on how our website design did or did not satisfy the necessary requirements. If changes were needed, we discussed what changes were needed and implemented them. Due to the simplicity of this lab, we were able to directly follow our initial Gantt Chart projections shown in Figure 18.
 
 ![image](https://user-images.githubusercontent.com/83149412/205475325-3eba4382-cfb3-40d6-9a18-3aa7e25380d4.png)
+
 **Figure 18:** Gantt chart
+
+<br>
 
 ### Test Report
 |Test Number|Description|Requirements|Results|Notes|
@@ -409,6 +447,8 @@ For project management, our group used an agile approach. We would start with a 
 |8|There is a comment feature for each member’s page|Must have a feature that allows for anyone to comment on the individual team member’s pages.|Pass|CommentBox was successfully implemented - the user just has to sign in with some sort of account for identification.|
 |9|The website has understandable and efficient flow between the pages|When the user first loads the website, there must be no confusion on how to navigate around. The flow of the website must be understandable from someone who has minimal experience creating/using a website.|Pass|Navigation is a priority. There are big text and picture icons that link the pages together. It is extremely hard to miss and not understand how to navigate.|
 |10|The website has an attractive and effective UI design|The website has to be pleasing to the eye and not drive any viewers away.|Pass|All the pages look really well and fit together well. There is a common layout between the individual pages and lots of images to represent creativity on the home and about pages.|
+
+<br>
 
 # Source Code
 [Home page HTML](https://github.com/johnelwart/Projects/blob/main/Senior%20Design%20Projects/Lab3-TeamWebsite/home.html)
