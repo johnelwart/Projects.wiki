@@ -2,6 +2,18 @@
 
 [Website Link](https://whispering-woodland-98528.herokuapp.com)
 
+# Contents
+* [Design Documentation](#Design-Documentation)
+  * [Software](#Software)
+  * [HTML and CSS](#HTML-and-CSS)
+  * [CommentBox](#CommentBox)
+  * [Heroku](#Heroku)
+* [Design Process and Experimentation](#Design-Process-and-Experimentation)
+  * [Software Design Process](#Software-Design-Process)
+  * [Project Retrospective](#Project-Retrospective)
+  * [Test Report](#Test-Report)
+* [Source Code](#Source-Code)
+
 # Design Documentation
 ### Software
 For this lab there were three main software components that we used: Hypertext Markup Language (HTML) and Cascading Style Sheets (CSS), CommentBox, and Heroku. HTML and CSS were used to design and connect the static web pages together. CommentBox was used to implement a comment box feature at the bottom of every personal profile page. Heroku was used to publish this site publicly for anyone to see and use. 
@@ -382,8 +394,9 @@ Overall, there was a fairly even distributed workload between each member. Aside
 For project management, our group used an agile approach. We would start with a plan and then design and develop that plan. After the design and development stage, we would move forward to the testing and deployment stage to make sure we were satisfying the requirements for this lab. After deploying the current website to Heroku, we reviewed and reflected on how our website design did or did not satisfy the necessary requirements. If changes were needed, we discussed what changes were needed and implemented them. Due to the simplicity of this lab, we were able to directly follow our initial Gantt Chart projections shown in Figure 18.
 
 ![image](https://user-images.githubusercontent.com/83149412/205475325-3eba4382-cfb3-40d6-9a18-3aa7e25380d4.png)
-**Figure 19:** Gantt chart
+**Figure 18:** Gantt chart
 
+### Test Report
 |Test Number|Description|Requirements|Results|Notes|
 |-----------|-----------|------------|-------|-----|
 |1|The website should be hosted publicly|Anyone with a browser and access to the internet should be able to access and explore the website. |Pass|The site is currently launched on an application called Heroku. Heroku connects to our Git repository and runs the code provided, allowing anyone on the internet to access it.
@@ -396,3 +409,9 @@ For project management, our group used an agile approach. We would start with a 
 |8|There is a comment feature for each member’s page|Must have a feature that allows for anyone to comment on the individual team member’s pages.|Pass|CommentBox was successfully implemented - the user just has to sign in with some sort of account for identification.|
 |9|The website has understandable and efficient flow between the pages|When the user first loads the website, there must be no confusion on how to navigate around. The flow of the website must be understandable from someone who has minimal experience creating/using a website.|Pass|Navigation is a priority. There are big text and picture icons that link the pages together. It is extremely hard to miss and not understand how to navigate.|
 |10|The website has an attractive and effective UI design|The website has to be pleasing to the eye and not drive any viewers away.|Pass|All the pages look really well and fit together well. There is a common layout between the individual pages and lots of images to represent creativity on the home and about pages.|
+
+# Source Code
+[Home page HTML](https://github.com/johnelwart/Projects/blob/main/Senior%20Design%20Projects/Lab3-TeamWebsite/home.html)
+[About page HTML](https://github.com/johnelwart/Projects/blob/main/Senior%20Design%20Projects/Lab3-TeamWebsite/about.html)
+[Johns page HTML](https://github.com/johnelwart/Projects/blob/main/Senior%20Design%20Projects/Lab3-TeamWebsite/john.html)
+[Code folder](https://github.com/johnelwart/Projects/tree/main/Senior%20Design%20Projects/Lab3-TeamWebsite)
