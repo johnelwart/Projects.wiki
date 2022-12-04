@@ -412,6 +412,9 @@ For project management, our group used an agile approach. We would start with a 
 
 # Source Code
 [Home page HTML](https://github.com/johnelwart/Projects/blob/main/Senior%20Design%20Projects/Lab3-TeamWebsite/home.html)
+
 [About page HTML](https://github.com/johnelwart/Projects/blob/main/Senior%20Design%20Projects/Lab3-TeamWebsite/about.html)
+
 [Johns page HTML](https://github.com/johnelwart/Projects/blob/main/Senior%20Design%20Projects/Lab3-TeamWebsite/john.html)
+
 [Code folder](https://github.com/johnelwart/Projects/tree/main/Senior%20Design%20Projects/Lab3-TeamWebsite)
