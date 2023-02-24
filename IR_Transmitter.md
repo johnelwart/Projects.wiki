@@ -379,5 +379,5 @@ Our group was split into two teams, namely the hardware team and the software te
 **Figure 17:** Actual Gantt chart
 
 # Source Code
-* [Java Code]()
-* [Arduino Code]()
+* [Java Code](https://github.com/johnelwart/Projects/tree/main/Senior%20Design%20Projects/Lab2-IR/src)
+* [Arduino Code](https://github.com/johnelwart/Projects/blob/main/Senior%20Design%20Projects/Lab2-IR/AtmegaTwilioCode.ino)
