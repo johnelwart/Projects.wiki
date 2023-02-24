@@ -83,3 +83,6 @@ Click the links below to go to the wiki page for each project that explains the 
 - [Lab 1: Wireless Thermometer](Wireless_Thermometer)
 - [Lab 2: IR Transmitter](IR_Transmitter)
 - [Lab 3: Team Website](Team_Website)
+
+## Senior ECE Design (Spring 2023)
+Coming soon!
