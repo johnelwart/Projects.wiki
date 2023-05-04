@@ -28,6 +28,7 @@ I used NI MultiSim to create the circuit schematic. The input and output probes 
   * [Implementing the G Function](#Implementing-the-G-Function)
   * [Implementing the M Function](#Implementing-the-M-Function)
   * [Implementing the S Function](#Implementing-the-S-Function)
+  * [Implementing the W Function](#Implementing-the-W-Function)
   * [Libraries Used](#Libraries-Used)
 * [Conclusion](#Conclusion)
 * [Source Code](#Source-Code)
@@ -41,7 +42,7 @@ analog converter, and a variable resistance potentiometer. The analog-to-digital
 be used to take either a single measurement, or several measurements at regular intervals, of an
 external voltage, and the potentiometer was to be wired such that the voltage seen by the ADC
 could be varied by changing the resistance. The digital-to-analog converter was to be used to
-generate an output voltage (on either one of its two output pins) of a specified magnitude.
+generate an output voltage (on either one of its two output pins) of a specified magnitude or create a waveform with a chosen frequency and for a chosen number of cycles.
 
 Additionally, the design was to include an RS232 interface (9600 8N1) that would be
 connected to a laptop/lab computer. All functions of the circuit should be triggered by means of
@@ -49,6 +50,8 @@ command-line commands entered by the user in the Arduino IDEs Serial Monitor int
 These commands should follow the format laid out in the table below.
 
 ![](https://github.com/johnelwart/Projects/blob/main/Embedded%20Systems%20Projects/Lab5-SignalLogging/Table.png)
+![image](https://user-images.githubusercontent.com/83149412/236111329-01fdbd40-55fa-4435-9607-96515c4bc212.png)
+
 
 This project was to be implemented with the C programming language. All delays
 necessary for this lab were generated using the _delay_ms() from the C built-in library
@@ -82,7 +85,7 @@ implementing and verifying the functionality of the G and M functions, we added 
 potentiometer, wiring the fixed pins to power and ground, and the variable pin to the ADC input.
 This allowed us to vary the measurement voltages by simply turning the potentiometer dial.
 
-To implement the S function, we needed to wire the DAC to the microcontroller. This
+To implement the S and W functions, we needed to wire the DAC to the microcontroller. This
 was relatively straightforward since the DAC only has eight pins. Pins 2 and 7 of the DAC are
 wired to ground and power, respectively. Pins 5 and 6, representing AD1 and AD0, the two
 address bits, were also grounded. Effectively, this assigns the DAC an address of 00, which will
@@ -218,6 +221,11 @@ passing in either 00000000 or 00000001, depending on which output channel needs 
 then use the function specified in Table 1 of the MAX518 data sheet to calculate the value which
 needs to be written to the DAC to produce the desired output voltage. We use the i2c_write()
 function to send that command, and then we use the i2c_stop() function to end communication.
+
+### Implementing the W Function
+Disclaimer: This function was not part of the project when I took the course. It was part of the lab when I was a Teaching Assistant for the course and I wrote the code for it just to make sure I knew how to do it.
+
+When a 'W' is read in the main function, a call is made to the function readW(). Inside the function, it follows the same process at reading in the parameters as the previous functions. It discards the comma after the 'W', then reads the single channel character. It then discards the next comma and processes the two frequency characters, either 10 or 20 Hz. It then discards the final comma and reads the number of waveforms the user desires. After the data is processed and checked for errors, a message with the form "Generating <number of waves> sine wave cycles with f=<frequency> Hz on DAC channel <channel number> is sent back to the serial monitor to confirm to the user that it received the data and the createWaveform function is called. The createWaveform uses the 64 digital values in the voltage array to set the DAC for a uniform amount of time creating the sine wave. To do this, it gets the period of the sine wave by diving 1 by the frequency. Then, it takes that result and divides it by 64 representing the 64 DAC values per wave. Finally it multiplies it by one million and casts the result to an integer to get a clean value that can be used to loop over the _delay_us(1) function from util\delay.h C library. For example: If the frequency passed in is 10Hz, 1 divided by 10Hz is 0.1 seconds, 0.1 seconds divided by 64 values is about 1.563 ms per value, finally 1.563 ms per cycle multiplied by 1,000,000 casted to an integer is 1,563. The _delay_us(1) function will be looped over 1,563 to create a 1.563 ms delay each time a new DAC value is loaded. The same process is used for 20Hz. Once the delay is determined, the code to set the DAC to the correct voltage at the correct channel (See [Implementing the S Function](#Implementing-the-S-Function)) is looped over by two for loops. The outer loop is the number of waves the user desires, the inner loop is to loop through all 64 values in the voltage array. Once the loops complete, the function transmits "Done" to the serial monitor to inform the user that the waveform has finished.
 
 ### Libraries Used
 To build this project, many libraries built into the C programming language were used.
