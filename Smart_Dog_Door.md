@@ -9,6 +9,7 @@
   - [Architecture](#Architecture)
   - [Hardware Parts List](#Hardware-Parts-List)
   - [Schematic](#Schematic)
+  - [Pictures](#Pictures)
   - [Software Flow Diagram](#Software-Flow-Diagram)
   - [UI and UX](#UI-and-UX)
   - [Maintenance](#Maintenance)
@@ -105,6 +106,11 @@ Another important component is our magnetic reed switch. This switch is mounted 
 
 ### Schematic
 ![image](https://github.com/johnelwart/Projects/assets/83149412/db939860-d881-4f98-8e51-2053cfc6ffaf)
+
+### Pictures
+![image](https://github.com/johnelwart/Projects/assets/83149412/90ad5c32-7c7c-471f-84fa-73368929dfeb)
+
+![image](https://github.com/johnelwart/Projects/assets/83149412/7f6aeb9c-2b0e-424f-a839-717a34575fed)
 
 ### Software Flow Diagram
 Described in Figure B is the overall flow chart for all of the software that is run across the Raspberry Pi, ATmega328P, and ESP32. All of the devices are similar when they first start up when the door is initially plugged in. Once receiving power, they are booted up normally and configure their pins to either output or input. Additionally, the Raspberry Pi starts the server automatically when an internet connection is established. 
