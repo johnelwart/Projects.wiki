@@ -85,4 +85,5 @@ Click the links below to go to the wiki page for each project that explains the 
 - [Lab 3: Team Website](Team_Website)
 
 ## Senior ECE Design (Spring 2023)
-Coming soon!
+Click the link below to go to the wiki page that includes the final documentation for our senior capstone project.
+ - [Smart Dog Door](Smart_Dog_Door)
