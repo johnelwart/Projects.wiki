@@ -1,3 +1,18 @@
+# Contents
+- [Introduction](#Introduction)
+- [Project Outcome](#Project-Outcome)
+- [Initial Design](#Initial-Design)
+- [Final Design](#Final-Design)
+- [Team Dynamic and Planning](#Team-Dynamic-and-Planning)
+- [Design Documentation](#Design-Documentation)
+  - [Constraints and Standards](#Constraints-and-Standards)
+  - [Architecture](#Architecture)
+  - [Hardware Parts List](#Hardware-Parts-List)
+  - [Schematic](#Schematic)
+  - [Software Flow Diagram](#Software-Flow-Diagram)
+  - [UI and UX](#UI-and-UX)
+  - [Maintenance](#Maintenance)
+  - [Test Report](#Test-Report) 
 # Introduction
 With dog ownership being so popular in modern society, we sought out to solve what we thought was a pressing issue. Dogs, like children, require care multiple times a day. Many dog owners struggle to run simple errands, maintain their social life, or even focus on their jobs due to their furry friend needing frequent bathroom breaks and play time. Our IoT DoggyDoor solves this issue. We took your everyday doggy door and made it smart. With a user friendly phone application, the pet owner can control the function of their doggy door. Whether that be by unlocking the door with the push of a button, or summoning their pet with the sound of a buzzer. One super smart feature that gives a pet owner more peace of mind is the ability to track their pets movement through a chip in their collar and allow for proximity access to the door. What this means is that, if the owner chooses, when their pet gets within a small range of the doggy door, the door will unlock and allow the pet to use it as needed. With our design, pet owners will now be able to go about their daily lives knowing their pets are safe, happy, and free.
 
@@ -102,7 +117,7 @@ The ESP32 has the simplest code flow of all devices. The device was programmed u
 
 ![image](https://github.com/johnelwart/Projects/assets/83149412/69d7423d-d033-4d29-82fe-368886183741)
 
-### UI/UX
+### UI and UX
 Figure C shows the mobile interface of our application. It prompts the user to log in with a unique username and password. If the user enters an invalid username and/or password, they are denied access to the doggy door. A message will display indicating that the credentials are invalid. Otherwise, valid usernames and passwords allow full access to the doggy door.
 
 Figure D shows the main page of the mobile interface upon successful login. At the top of the page, there are live updates of the status of the lock, the status of the door, and if the pet is nearby (if the Collar Track feature is enabled). Each feature has short text beneath it, which describes the functionality of the button. For security purposes, the user is prompted to log out at the bottom of the page.
@@ -119,8 +134,23 @@ Some enhancements that could be made to our doggy door would be a more slender d
 ### Test Report
 |Number|Description|Requirements|Results|Result Notes|
 |:----:|-----------|------------|-------|------------|
-|1|||||
-|1|||||
-|1|||||
-|1|||||
-|1|||||
+|1|Web application unlocking and locking|The user should be able to control the unlocking and locking of the door from the application with a delay no longer than 2 seconds.|PASS|Response time is satisfied and the status of the door updates|
+|2|Web application collar tracking |The user should be able to toggle on or off the collar tracking capabilities with a delay no longer than 2 seconds.|PASS|Response time is satisfied and the status of the door updates in real time inside of the application.|
+|3|User log-in page|User log-in page should be secure to the user's unique username and password.|PASS|False username and/or password attempts properly deny access to the doggy door. Correct usernames and passwords allow full access to the doors capabilities.|
+|4|Bluetooth collar chip response time|When the Bluetooth collar chip is within range of the door and Bluetooth collar tracking is turned on by the user, the door should unlock/lock with a delay no longer than 2 seconds.|PASS|Bluetooth collar chip response within the time restraint and functions as expected. When Bluetooth collar tracking is turned off, the collar does not have access to the door’s unlocking and locking features.|
+|5|Web application startup|The user web application should deploy when the device is connected to power. The device should be ready in less than 2 minutes.|PASS|The server deploys when power is connected and remains on until power is disconnected. The server deploys and the device is ready within our written time constraint.|
+|6|Unlocking and locking live update|The user application should display a real time update on the current status of the door - unlocked or locked. The status should change each time the page refreshes itself.|PASS|The application displays the correct status of the door locks each time the server refreshes the webpage.|
+|7|Pet nearby update|The web application should give a real time update on if the user's pet is near the door. This update should take place each time the server refreshes the web page.|PASS|The owner is able to see a real time update on if their pet is near the door or not. This update happens within our time constraint.|
+|8|Door opened or closed|The web application should display a live update on whether the door is open or closed. This data should be displayed to the user each time the server refreshes the web page.|PASS|The user is able to see a live update on the door’s status (open or closed) each time the web page is refreshed by the server.|
+|9|Door lock when door is open|The door should not lock when the door is open.|PASS|The door will not lock when the door is open, it will wait until the door has been closed for a full second before locking.|
+|10|Servos perform locking/unlocking  maneuver|All three servos should lock or unlock the door when commanded in under 2 seconds.|PASS|Servos work as needed and satisfy time constraints.|
+|11|Industrial temperature range|All components should be able to withstand the standard industrial temperature range of -40°C to +85°C|PASS|We chose components that were manufactured with this temperature range in mind, thus all components working together will be able to withstand this range. The door remains on the interior of the house so this was not a huge concern.|
+|12|Physical security|The door should be able to withstand the average 50 lb force punch in the event of a break-in, etc.|PASS|The door’s three locks work together to provide a strong, safe, and secure door.|
+|13|Summon pet|The user should be able to summon their pet via a buzzer from the web application.|PASS|The user is able to press a button in the application that sounds a quick buzzer for their pet. This is a training feature that the owner and their pet would have to work on.|
+|14|Door auto close|The door should automatically close when not being used.|PASS|The door is closed via a magnet. When the door is left to swing free, the magnet slows the door to a stop and holds it in position for it to be either locked or unlocked.|
+|15|Logout function|The user should have the ability to log out of their doggy door account to avoid security risks.|PASS|The web application is equipped with a logout button to allow the user to disconnect from their doggy door but still have the door function as requested.|
+|16|LED status Indicators|RED and GREEN LED should indicate if the door is open or closed.|PASS|LEDs light up when the door is open or closed in green and red respectively.|
+|17|Weather seal on door|The seal around the door should be weatherproof.|PASS|The door is equipped with a brush seal around the entire door to keep wind, weather and debris from entering into the user's home.|
+|18|Bluetooth tag and collar|The bluetooth tag should remain fixed to the pet's collar under most extreme circumstances, such as pet running, rolling, sleeping, jumping, etc.|PASS|Tag stays fixed to the pet's collar very well.|
+|19|Wiring|All wires should remain fixed behind the door to avoid loose wiring and risk of damage.|PASS|Wires are fixed in place to avoid damage or pet interference.|
+|20|Bluetooth collar tag startup|The bluetooth collar tag should connect to the bluetooth sensor in the door within 2 minutes of being turned on.|PASS|Bluetooth connection is established after 25 seconds +/- 10%|
