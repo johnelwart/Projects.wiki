@@ -15,6 +15,23 @@
   * [Testing and Simulation](#Part-Three-Testing-and-Simulation)
 * [Source Code](#Source-Code)
 
+## Processor Specifications
+| Characteristic | Value |
+| -------------- | ----- |
+| Word length    | 32 bit |
+| Bit ordering   | little endian |
+| General purpose registers | 16 x 32 bits |
+| Program Counter | 16 bits |
+|Instruction/data space| 2^16 = 64 kilo-words = 64KW|
+|Addressing resolution|32 bit word|
+|byte ordering|little endian|
+|instruction set| LOAD/STORE architecture|
+|Register operand length| 32 bit|
+|Immediate operand length| 16 bit|
+|Clock rate | 1 cycle/10ns = 100MHz|
+|Cycles per instruction| 5 CPI|
+| Addressing modes| immediate, register-direct, register-indirect, index, absolute, auto pre-increment, auto post-decrement|
+
 # Part 1
 ## Part One Datapath Schematic
 ![image](https://user-images.githubusercontent.com/83149412/155803428-d9b5149c-308b-4976-add4-8ebfafc42d00.png)
