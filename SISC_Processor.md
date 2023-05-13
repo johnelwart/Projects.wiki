@@ -18,19 +18,19 @@
 ## Processor Specifications
 | Characteristic | Value |
 | -------------- | ----- |
-| Word length    | 32 bit |
-| Bit ordering   | little endian |
-| General purpose registers | 16 x 32 bits |
-| Program Counter | 16 bits |
-|Instruction/data space| 2^16 = 64 kilo-words = 64KW|
+|Word length|32 bit|
+|Bit ordering| little endian|
+|General purpose registers|16 x 32 bits|
+|Program Counter| 16 bits|
+|Instruction/data space|2^16 = 64 kilo-words = 64KW|
 |Addressing resolution|32 bit word|
-|byte ordering|little endian|
-|instruction set| LOAD/STORE architecture|
-|Register operand length| 32 bit|
-|Immediate operand length| 16 bit|
-|Clock rate | 1 cycle/10ns = 100MHz|
-|Cycles per instruction| 5 CPI|
-| Addressing modes| immediate<br>register-direct<br>register-indirect<br>index<br>absolute<br>auto pre-increment<br>auto post-decrement|
+|Byte ordering|little endian|
+|Instruction set| LOAD/STORE architecture|
+|Register operand length|32 bit|
+|Immediate operand length|16 bit|
+|Clock rate|1 cycle/10ns = 100MHz|
+|Cycles per instruction|5 CPI|
+|Addressing modes|immediate<br>register-direct<br>register-indirect<br>index<br>absolute<br>auto pre-increment<br>auto post-decrement|
 
 # Part 1
 ## Part One Datapath Schematic
