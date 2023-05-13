@@ -30,7 +30,7 @@
 |Immediate operand length| 16 bit|
 |Clock rate | 1 cycle/10ns = 100MHz|
 |Cycles per instruction| 5 CPI|
-| Addressing modes| immediate, register-direct, register-indirect, index, absolute, auto pre-increment, auto post-decrement|
+| Addressing modes| immediate<br>register-direct<br>register-indirect<br>index<br>absolute<br>auto pre-increment<br>auto post-decrement|
 
 # Part 1
 ## Part One Datapath Schematic
