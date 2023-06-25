@@ -18,7 +18,7 @@ I used NI MultiSim to create the circuit schematic. The input and output probes 
 * [Introduction](#Introduction)
   * [Motivation & Background](#Motivation-and-Background)
   * [Goals & Specifications](#Goals-and-Specifications)
-* [Implementation](Implementation)
+* [Implementation](#Implementation)
   * [Overview](#Overview)
   * [Hardware Description](#Hardware-Description)
   * [Software Description](#Software-Description)
