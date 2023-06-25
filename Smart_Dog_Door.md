@@ -1,3 +1,5 @@
+[Home](Home)
+
 # Contents
 - [Introduction](#Introduction)
 - [Project Outcome](#Project-Outcome)
