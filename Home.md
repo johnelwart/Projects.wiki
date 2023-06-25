@@ -1,6 +1,3 @@
-### Contents
-
-
 ## Computers in Engineering (Spring 2021)
 Click the links below to go to the source code for the assignment.
 - [Homework 1: Blackjack Dice Game](https://github.com/johnelwart/Projects/blob/main/CIE%20Programs/Homework%201/src/main.cpp)
