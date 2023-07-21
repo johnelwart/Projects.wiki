@@ -1,18 +1,16 @@
 [Home](Home)
 
-[Website Link](https://whispering-woodland-98528.herokuapp.com)
-
 # Contents
-* [Design Documentation](#Design-Documentation)
-  * [Software](#Software)
-  * [HTML and CSS](#HTML-and-CSS)
-  * [CommentBox](#CommentBox)
-  * [Heroku](#Heroku)
-* [Design Process and Experimentation](#Design-Process-and-Experimentation)
-  * [Software Design Process](#Software-Design-Process)
-  * [Project Retrospective](#Project-Retrospective)
-  * [Test Report](#Test-Report)
-* [Source Code](#Source-Code)
+* [Design Documentation](#design-documentation)
+  * [Software](#software)
+  * [HTML and CSS](#html-and-css)
+  * [CommentBox](#commentbox)
+  * [Heroku](#heroku)
+* [Design Process and Experimentation](#design-process-and-experimentation)
+  * [Software Design Process](#software-design-process)
+  * [Project Retrospective](#project-retrospective)
+  * [Test Report](#test-report)
+* [Source Code](#source-code)
 
 # Design Documentation
 ### Software
