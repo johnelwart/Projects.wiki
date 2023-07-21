@@ -13,22 +13,22 @@ I used NI MultiSim to create the circuit schematic. The input and output probes 
 *** The lab report was written by my lab partner ***
 
 ## Contents
-* [Introduction](#Introduction)
-* [How It Works](#How-It-Works)
-  * [Hardware](#Hardware)
-  * [Software](#Software)
-  * [The Start Sequence](#The-Start-Sequence)
-  * [The Display Loop](#The-display-Loop)
-  * [The Main Loop](#The-Main-Loop)
-  * [cwDisplay & ccwDisplay](#cwDisplay-and-ccwDisplay)
-  * [Displaying Strings and Data to the LCD](#Displaying-Strings-and-Data-to-the-LCD)
-  * [Strobing the LCD](#Strobing-the-LCD)
-  * [Initializing the LCD](#Initializing-the-LCD)
-  * [Writing Commands to the LCD](#Writing-Commands-to-the-LCD)
-  * [The Interrupt Service Routines](#The-Interrupt-Service-Routines)
-  * [Generating Delays](#Generating-Delays)
-* [Conclusion](#Conclusion)
-* [Source Code](#Source-Code)
+* [Introduction](#introduction)
+* [How It Works](#how-it-works)
+  * [Hardware](#hardware)
+  * [Software](#software)
+  * [The Start Sequence](#the-start-sequence)
+  * [The Display Loop](#the-display-loop)
+  * [The Main Loop](#the-main-loop)
+  * [cwDisplay & ccwDisplay](#cwdisplay-and-ccwdisplay)
+  * [Displaying Strings and Data to the LCD](#displaying-strings-and-data-to-the-lcd)
+  * [Strobing the LCD](#strobing-the-lcd)
+  * [Initializing the LCD](#initializing-the-lcd)
+  * [Writing Commands to the LCD](#writing-commands-to-the-lcd)
+  * [The Interrupt Service Routines](#the-interrupt-service-routines)
+  * [Generating Delays](#generating-delays)
+* [Conclusion](#conclusion)
+* [Source Code](#source-code)
 
 ## Introduction
 The goal of this lab was to create a brightness-adjustable LED source, capable of turning
