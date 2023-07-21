@@ -1,19 +1,19 @@
 [Home](Home)
 
 ## Contents
-* [Part 1](#Part-1)
-  * [Datapath Schematic](#Part-One-Datapath-Schematic)
-  * [Part Description](#Part-One-Description)
-  * [Testing and Simulation](#Part-One-Testing-and-Simulation)
-* [Part 2](#Part-2)
-  * [Datapath Schematic](#Part-Two-Datapath-Schematic)
-  * [Part Description](#Part-Two-Description)
-  * [Testing and Simulation](#Part-Two-Testing-and-Simulation)
-* [Part 3](#Part-3)
-  * [Datapath Schematic](#Part-Three-Datapath-Schematic)
-  * [Part Description](#Part-Three-Description)
-  * [Testing and Simulation](#Part-Three-Testing-and-Simulation)
-* [Source Code](#Source-Code)
+* [Part 1](#part-1)
+  * [Datapath Schematic](#part-one-datapath-schematic)
+  * [Part Description](#part-one-description)
+  * [Testing and Simulation](#part-one-testing-and-simulation)
+* [Part 2](#part-2)
+  * [Datapath Schematic](#part-two-datapath-schematic)
+  * [Part Description](#part-two-description)
+  * [Testing and Simulation](#part-two-testing-and-simulation)
+* [Part 3](#part-3)
+  * [Datapath Schematic](#part-three-datapath-schematic)
+  * [Part Description](#part-three-description)
+  * [Testing and Simulation](#part-three-testing-and-simulation)
+* [Source Code](#source-code)
 
 ## Processor Specifications
 | Characteristic | Value |
