@@ -13,18 +13,18 @@ I used NI MultiSim to create the circuit schematic. The input and output probes 
 *** The lab report was written by my lab partner ***
 
 ## Contents
-* [Introduction](#Introduction)
-* [How It Works](#How-It-Works)
-  * [Hardware](#Hardware)
-  * [Software](#Software)
-  * [Pushbuttons](#Pushbuttons)
-  * [Display Subroutine](#Display-Subroutine)
-  * [Software Debounce 1](#Software-Debounce-1)
-  * [Software Debounce 2](#Software-Debounce-2)
-  * [Extras](#Extras)
-  * [Delays](#Delays)
-* [Conclusion](#Conclusion)
-* [Source Code](#Source-Code)
+* [Introduction](#introduction)
+* [How It Works](#how-it-works)
+  * [Hardware](#hardware)
+  * [Software](#software)
+  * [Pushbuttons](#pushbuttons)
+  * [Display Subroutine](#display-subroutine)
+  * [Software Debounce 1](#software-debounce-1)
+  * [Software Debounce 2](#software-debounce-2)
+  * [Extras](#extras)
+  * [Delays](#delays)
+* [Conclusion](#conclusion)
+* [Source Code](#source-code)
 
 ## Introduction
 The goal of this lab was to create a microcontroller-based stopwatch using two seven-segment LED displays and two eight-bit shift registers, which is controlled by two pushbutton switches. One of the switches acts as a start/stop mechanism, beginning and ending the counting of the stopwatch, while the other switch acts as a reset mechanism and allows for toggling between the two different modes (100 millisecond increments and 1 second increments). We used several loops to generate the delays necessary to implement the two modes, as well as sample inputs when debouncing our switches.
