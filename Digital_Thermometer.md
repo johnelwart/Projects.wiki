@@ -13,16 +13,16 @@ I used NI MultiSim to create the circuit schematic. The input and output probes 
 *** The lab report was written by my lab partner ***
 
 ## Contents
-* [Introduction](#Introduction)
-* [How It Works](#How-It-Works)
-  * [Hardware](#Hardware)
-  * [Software](#Software)
-  * [The Main Loop](#The-Main-Loop)
-  * [Reading and Displaying the Temperature](#Reading-and-Displaying-the-Temperature)
-  * [Interacting with the RPG and Pushbutton](#Interacting-with-the-RPG-and-Pushbutton)
-  * [Generating Delays](#Generating-Delays)
-* [Conclusion](#Conclusion)
-* [Source Code](#Source-Code)
+* [Introduction](#introduction)
+* [How It Works](#how-it-works)
+  * [Hardware](#hardware)
+  * [Software](#software)
+  * [The Main Loop](#the-main-loop)
+  * [Reading and Displaying the Temperature](#reading-and-displaying-the-temperature)
+  * [Interacting with the RPG and Pushbutton](#interacting-with-the-rpg-and-pushbutton)
+  * [Generating Delays](#generating-delays)
+* [Conclusion](#conclusion)
+* [Source Code](#source-code)
 
 ## Introduction
 The goal of this lab was to create a microcontroller-based thermostat capable of sensing
